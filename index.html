@@ -13,43 +13,97 @@
     <p>共 <b id="totalCount">0</b> 道题 · 进度与错题自动保存到本机（Cookie / localStorage）</p>
   </header>
 
-  <!-- 首页 -->
+  <!-- ============ 首页 ============ -->
   <section id="homeView">
+    <div class="home-stats" id="homeStats"></div>
     <div class="home-grid">
       <div class="home-card exam" id="cardExam">
         <div class="home-icon">📝</div>
         <h2>模拟考试</h2>
-        <p>随机抽取 50 道题，计时答题，交卷后显示成绩、用时和本次错题。每题 2 分，满分 100。</p>
+        <p>随机抽 50 题（30 单选 + 10 多选 + 10 判断），每题 2 分，满分 100，可限时。</p>
         <button class="primary">开始考试 →</button>
+        <button class="ghost" id="homeExamHistory">📋 考试记录</button>
       </div>
       <div class="home-card seq" id="cardSeq">
         <div class="home-icon">📚</div>
         <h2>顺序练习</h2>
-        <p>按题号顺序练习全部题目，答对选项变绿，答错显示正确答案，进度自动保存。</p>
+        <p>按题号顺序练习全部题目，答对变绿、答错显示答案，进度自动保存。</p>
         <button class="primary">开始练习 →</button>
+        <button class="ghost" id="homeBrowseAll">👀 查看所有题目</button>
       </div>
       <div class="home-card wrong" id="cardWrong">
         <div class="home-icon">🎯</div>
         <h2>错题练习</h2>
-        <p>只练错题集里的题目。答错自动加入错题集，答对也会保留，需手动移除。当前 <b id="homeWrongCount">0</b> 题。</p>
+        <p>只练错题集。答错自动加入，连续答对 2 次自动移出。当前 <b id="homeWrongCount">0</b> 题。</p>
         <button class="primary">练习错题 →</button>
+        <button class="ghost" id="homeWrongList">错题集管理</button>
+      </div>
+      <div class="home-card type" id="cardType">
+        <div class="home-icon">🧩</div>
+        <h2>题型专练</h2>
+        <p>按题型针对性练习：单选、多选、判断，想练哪种练哪种。</p>
+        <button class="primary">选择题型 →</button>
       </div>
     </div>
+    <div class="shortcut-hint" id="shortcutHint">
+      <span>⌨ 快捷键：</span>
+      <kbd>A</kbd><kbd>B</kbd><kbd>C</kbd><kbd>D</kbd> 选择（判断题 A=正确、B=错误）
+      <kbd>←</kbd><kbd>→</kbd> 上一题/下一题
+      <kbd>Enter</kbd> 下一题 / 多选提交 / 末题交卷
+    </div>
     <div class="home-extra">
-      <button class="ghost" id="homeExamHistory">📋 考试记录</button>
-      <button class="ghost" id="homeWrongList">错题集管理</button>
-      <button class="ghost" id="homeReset">清除进度</button>
+      <button class="reset-all" id="homeReset">🗑 清空所有本地记录</button>
     </div>
   </section>
 
+  <!-- ============ 考试设置 ============ -->
+  <section id="examSetupView" class="hidden">
+    <div class="toolbar">
+      <button class="ghost" id="btnExamSetupHome">← 返回首页</button>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0;text-align:center">📝 模拟考试设置</h2>
+      <p style="text-align:center;color:var(--muted);font-size:14px">
+        随机抽取 50 题：<b>30 单选 + 10 多选 + 10 判断</b>，每题 2 分，满分 100</p>
+      <div class="exam-setup-inline">
+        <label><input type="checkbox" id="examTimed"> ⏱ 限时模式（60 分钟，到时自动交卷）</label>
+      </div>
+      <div class="actions" style="justify-content:center;margin-top:22px">
+        <button class="primary" id="btnStartExam" style="font-size:16px;padding:12px 32px">开始考试 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 题型专练选择 ============ -->
+  <section id="typeView" class="hidden">
+    <div class="toolbar">
+      <button class="ghost" id="btnTypeHome">← 返回首页</button>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0;text-align:center">🧩 题型专练</h2>
+      <p style="text-align:center;color:var(--muted);font-size:14px">选择一种题型开始针对性练习</p>
+      <div class="type-grid">
+        <div class="type-card" data-type="single">
+          <div class="type-icon">Ⓐ</div><h3>单选题</h3>
+          <p>每题只有一个正确答案</p><span class="type-count" id="typeCountSingle">0 题</span>
+        </div>
+        <div class="type-card" data-type="multi">
+          <div class="type-icon">☑</div><h3>多选题</h3>
+          <p>每题有两个及以上正确答案</p><span class="type-count" id="typeCountMulti">0 题</span>
+        </div>
+        <div class="type-card" data-type="tf">
+          <div class="type-icon">✓✗</div><h3>判断题</h3>
+          <p>判断说法正确或错误</p><span class="type-count" id="typeCountTf">0 题</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 答题 / 考试 ============ -->
   <section id="quizView" class="hidden">
     <div class="toolbar">
-      <button class="ghost" id="btnHome">🏠 首页</button>
-      <button class="primary" id="btnExam">📝 模拟考试</button>
-      <button class="primary" id="btnAll">顺序练习</button>
-      <button class="danger" id="btnWrong">错题练习 <span id="wrongBadge"></span></button>
-      <button class="ghost" id="btnWrongList">错题集管理</button>
-      <button class="ghost" id="btnReset">清除进度</button>
+      <button class="ghost" id="btnHome">← 返回首页</button>
+      <span class="badge" id="modeLabel"></span>
     </div>
     <div class="topbar">
       <div class="progress"><i id="bar"></i></div>
@@ -61,7 +115,7 @@
       <button class="ghost" id="btnJump">跳转</button>
     </div>
     <div id="examBar" class="exam-bar hidden">
-      <span>⏱ 用时 <b id="examTime">00:00</b></span>
+      <span>⏱ <span id="examTimeLabel">用时</span> <b id="examTime">00:00</b></span>
       <span>已作答 <b id="examDone">0</b> / 50</span>
       <span class="exam-tip">每题 2 分 · 满分 100</span>
       <button id="btnSubmitExam" class="danger">交卷</button>
@@ -70,9 +124,8 @@
     <div id="examSheet" class="exam-sheet hidden"></div>
     <div class="card" id="quizCard">
       <div class="qmeta">
+        <span class="badge type-big" id="qTypeTag"></span>
         <span class="badge" id="qNum"></span>
-        <span class="badge tf hidden" id="qTypeTf">判断题</span>
-        <span class="badge multi hidden" id="qTypeMulti">多选题</span>
         <button class="star" id="btnStar" title="加入错题集">☆</button>
         <button class="ghost hidden" id="btnRemoveWrong" style="padding:5px 12px;font-size:12px">移出错题集</button>
       </div>
@@ -82,23 +135,72 @@
       <div class="result" id="result"></div>
       <div class="actions">
         <button id="btnPrev" class="ghost hidden">← 上一题</button>
+        <button id="btnRetry" class="ghost hidden">↻ 重做本题</button>
         <button id="btnSubmitMulti" class="primary hidden">提交答案</button>
         <button id="btnNext" class="primary hidden">下一题 →</button>
       </div>
     </div>
   </section>
 
+  <!-- ============ 浏览全部题目 ============ -->
+  <section id="browseView" class="hidden">
+    <div class="toolbar">
+      <button class="primary" id="btnBrowseHome">← 返回首页</button>
+    </div>
+    <div class="browse-tools">
+      <div class="browse-search-row">
+        <input type="text" id="browseSearchInput" placeholder="输入关键词搜索题目（如：算法、二进制、数据库）" maxlength="60">
+        <button class="primary" id="btnBrowseSearch">🔍 搜索</button>
+        <button class="ghost hidden" id="btnBrowseClearSearch">清除</button>
+      </div>
+      <div class="browse-jump-row">
+        <span>题号跳转：</span>
+        <input type="number" id="browseJumpInput" min="1" placeholder="题号" style="width:90px">
+        <button class="ghost" id="btnBrowseJump">跳转</button>
+      </div>
+      <div id="browseResultBox" class="browse-result hidden">
+        <div class="browse-result-head">
+          <b id="browseResultCount"></b>
+          <button class="ghost" id="btnBrowseResultClose">收起结果 ✕</button>
+        </div>
+        <div id="browseResultList" class="browse-result-list"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="qmeta">
+        <span class="badge type-big" id="browseTypeTag"></span>
+        <span class="badge" id="browseNum"></span>
+      </div>
+      <div class="qtext" id="browseText"></div>
+      <div class="qimages" id="browseImages"></div>
+      <div class="options" id="browseOptions"></div>
+      <div class="result show right" id="browseAnswer" style="margin-top:18px"></div>
+      <div class="actions" style="justify-content:space-between">
+        <button id="btnBrowsePrev" class="ghost">← 上一题</button>
+        <button id="btnBrowseNext" class="primary">下一题 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 错题集管理 ============ -->
   <section id="listView" class="hidden">
     <div class="toolbar">
-      <button class="primary" id="btnBack">← 返回答题</button>
+      <button class="primary" id="btnBack">← 返回首页</button>
       <button class="danger" id="btnClearWrong">清空错题集</button>
     </div>
     <div class="card">
       <h2 style="margin-top:0">错题集 <span id="listCount" style="color:var(--muted);font-size:15px"></span></h2>
+      <div class="wrong-filter">
+        <button class="primary" data-wf="all">全部</button>
+        <button class="ghost" data-wf="single">单选题</button>
+        <button class="ghost" data-wf="multi">多选题</button>
+        <button class="ghost" data-wf="tf">判断题</button>
+      </div>
       <div id="wrongList" class="list"></div>
     </div>
   </section>
 
+  <!-- ============ 考试记录列表 ============ -->
   <section id="historyView" class="hidden">
     <div class="toolbar">
       <button class="primary" id="btnHistoryBack">← 返回首页</button>
@@ -106,35 +208,45 @@
     </div>
     <div class="card">
       <h2 style="margin-top:0">📋 考试记录 <span id="historyCount" style="color:var(--muted);font-size:15px"></span></h2>
+      <p style="color:var(--muted);font-size:12px">仅保留最近 5 次考试成绩</p>
+      <div id="historyTrend" class="history-trend"></div>
       <div id="historyList" class="list"></div>
     </div>
   </section>
 
+  <!-- ============ 成绩 / 考试详情 ============ -->
   <section id="resultView" class="hidden">
+    <div class="toolbar">
+      <button class="ghost" id="btnResultBack">← 返回首页</button>
+    </div>
     <div class="card">
-      <h2 style="margin-top:0;text-align:center">📊 模拟考试成绩</h2>
+      <h2 style="margin-top:0;text-align:center" id="resultTitle">📊 模拟考试成绩</h2>
       <div class="score-box">
         <div class="score-main"><b id="scoreVal">0</b><span>分</span></div>
         <div class="score-meta">
           <div>⏱ 用时：<b id="scoreTime">00:00</b></div>
           <div>答对：<b id="scoreRight">0</b> / 50 题</div>
-          <div>每题 2 分 · 满分 100 分</div>
+          <div>答错：<b id="scoreWrongCount">0</b> 题　每题 2 分 · 满分 100</div>
+          <div id="scoreDate" style="display:none"></div>
         </div>
       </div>
-      <h3 style="margin:22px 0 10px">本次错题 <span id="examWrongCount" style="color:var(--muted);font-size:14px"></span></h3>
-      <div id="examWrongList" class="list"></div>
+      <div class="paper-toolbar">
+        <button id="btnShowAll" class="primary">全部题目</button>
+        <button id="btnShowWrong" class="danger">错题展示 <span id="paperWrongBadge"></span></button>
+        <button id="btnAddAllWrong" class="ghost">📌 将本卷错题加入错题集</button>
+      </div>
+      <div class="paper-nav" id="paperNav"></div>
+      <div id="paperList" class="paper-list"></div>
       <div class="actions" style="justify-content:center;margin-top:22px">
-        <button id="btnExamAgain" class="primary">再考一次</button>
-        <button id="btnAddExamWrong" class="ghost">将本次错题加入错题集</button>
-        <button id="btnResultBack" class="ghost">返回练习</button>
+        <button id="btnExamAgain" class="primary hidden">再考一次</button>
       </div>
     </div>
   </section>
 
-  <div class="foot">题库共 457 道有标准答案的题目 · 数据保存于本机浏览器，无需联网 · 点击图片可放大</div>
+  <div class="foot">题库共 <span id="footTotal">457</span> 道有标准答案的题目 · 数据保存于本机浏览器，无需联网 · 点击图片可放大</div>
 </div>
 
-<script src="data/questions.js"></script>
-<script src="js/app.js"></script>
+<script src="data/questions.js?v=2"></script>
+<script src="js/app.js?v=18"></script>
 </body>
 </html>

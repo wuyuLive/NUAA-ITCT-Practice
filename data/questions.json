@@ -26,7 +26,8 @@
       "answer": "B",
       "type": "single",
       "id": 1,
-      "images": []
+      "images": [],
+      "origNum": 1
     },
     {
       "num": 2,
@@ -52,7 +53,8 @@
       "answer": "C",
       "type": "single",
       "id": 2,
-      "images": []
+      "images": [],
+      "origNum": 2
     },
     {
       "num": 3,
@@ -78,7 +80,8 @@
       "answer": "D",
       "type": "single",
       "id": 3,
-      "images": []
+      "images": [],
+      "origNum": 3
     },
     {
       "num": 4,
@@ -104,7 +107,8 @@
       "answer": "B",
       "type": "single",
       "id": 4,
-      "images": []
+      "images": [],
+      "origNum": 4
     },
     {
       "num": 5,
@@ -130,7 +134,8 @@
       "answer": "A",
       "type": "single",
       "id": 5,
-      "images": []
+      "images": [],
+      "origNum": 5
     },
     {
       "num": 6,
@@ -156,7 +161,8 @@
       "answer": "B",
       "type": "single",
       "id": 6,
-      "images": []
+      "images": [],
+      "origNum": 6
     },
     {
       "num": 7,
@@ -182,7 +188,8 @@
       "answer": "A",
       "type": "single",
       "id": 7,
-      "images": []
+      "images": [],
+      "origNum": 7
     },
     {
       "num": 8,
@@ -208,7 +215,8 @@
       "answer": "B",
       "type": "single",
       "id": 8,
-      "images": []
+      "images": [],
+      "origNum": 8
     },
     {
       "num": 9,
@@ -234,7 +242,8 @@
       "answer": "D",
       "type": "single",
       "id": 9,
-      "images": []
+      "images": [],
+      "origNum": 9
     },
     {
       "num": 10,
@@ -260,7 +269,8 @@
       "answer": "B",
       "type": "single",
       "id": 10,
-      "images": []
+      "images": [],
+      "origNum": 10
     },
     {
       "num": 11,
@@ -286,7 +296,8 @@
       "answer": "C",
       "type": "single",
       "id": 11,
-      "images": []
+      "images": [],
+      "origNum": 11
     },
     {
       "num": 12,
@@ -312,7 +323,8 @@
       "answer": "ABCD",
       "type": "multi",
       "id": 12,
-      "images": []
+      "images": [],
+      "origNum": 12
     },
     {
       "num": 13,
@@ -338,7 +350,8 @@
       "answer": "ABD",
       "type": "multi",
       "id": 13,
-      "images": []
+      "images": [],
+      "origNum": 13
     },
     {
       "num": 14,
@@ -364,7 +377,8 @@
       "answer": "ABC",
       "type": "multi",
       "id": 14,
-      "images": []
+      "images": [],
+      "origNum": 14
     },
     {
       "num": 15,
@@ -390,7 +404,8 @@
       "answer": "BCD",
       "type": "multi",
       "id": 15,
-      "images": []
+      "images": [],
+      "origNum": 15
     },
     {
       "num": 16,
@@ -416,7 +431,8 @@
       "answer": "AC",
       "type": "multi",
       "id": 16,
-      "images": []
+      "images": [],
+      "origNum": 16
     },
     {
       "num": 17,
@@ -442,7 +458,8 @@
       "answer": "BD",
       "type": "multi",
       "id": 17,
-      "images": []
+      "images": [],
+      "origNum": 17
     },
     {
       "num": 18,
@@ -468,7 +485,8 @@
       "answer": "ACD",
       "type": "multi",
       "id": 18,
-      "images": []
+      "images": [],
+      "origNum": 18
     },
     {
       "num": 19,
@@ -494,7 +512,8 @@
       "answer": "ABCD",
       "type": "multi",
       "id": 19,
-      "images": []
+      "images": [],
+      "origNum": 19
     },
     {
       "num": 20,
@@ -503,7 +522,8 @@
       "answer": "正确",
       "type": "tf",
       "id": 20,
-      "images": []
+      "images": [],
+      "origNum": 20
     },
     {
       "num": 21,
@@ -512,7 +532,8 @@
       "answer": "错误",
       "type": "tf",
       "id": 21,
-      "images": []
+      "images": [],
+      "origNum": 21
     },
     {
       "num": 22,
@@ -521,7 +542,8 @@
       "answer": "错误",
       "type": "tf",
       "id": 22,
-      "images": []
+      "images": [],
+      "origNum": 22
     },
     {
       "num": 23,
@@ -530,7 +552,8 @@
       "answer": "错误",
       "type": "tf",
       "id": 23,
-      "images": []
+      "images": [],
+      "origNum": 23
     },
     {
       "num": 24,
@@ -539,7 +562,8 @@
       "answer": "正确",
       "type": "tf",
       "id": 24,
-      "images": []
+      "images": [],
+      "origNum": 24
     },
     {
       "num": 25,
@@ -548,7 +572,8 @@
       "answer": "错误",
       "type": "tf",
       "id": 25,
-      "images": []
+      "images": [],
+      "origNum": 25
     },
     {
       "num": 26,
@@ -574,7 +599,8 @@
       "answer": "A",
       "type": "single",
       "id": 26,
-      "images": []
+      "images": [],
+      "origNum": 26
     },
     {
       "num": 27,
@@ -583,7 +609,8 @@
       "answer": "正确",
       "type": "tf",
       "id": 27,
-      "images": []
+      "images": [],
+      "origNum": 27
     },
     {
       "num": 28,
@@ -609,7 +636,8 @@
       "answer": "B",
       "type": "single",
       "id": 28,
-      "images": []
+      "images": [],
+      "origNum": 28
     },
     {
       "num": 29,
@@ -635,7 +663,8 @@
       "answer": "A",
       "type": "single",
       "id": 29,
-      "images": []
+      "images": [],
+      "origNum": 29
     },
     {
       "num": 30,
@@ -661,7 +690,8 @@
       "answer": "D",
       "type": "single",
       "id": 30,
-      "images": []
+      "images": [],
+      "origNum": 30
     },
     {
       "num": 31,
@@ -687,7 +717,8 @@
       "answer": "D",
       "type": "single",
       "id": 31,
-      "images": []
+      "images": [],
+      "origNum": 31
     },
     {
       "num": 32,
@@ -713,7 +744,8 @@
       "answer": "D",
       "type": "single",
       "id": 32,
-      "images": []
+      "images": [],
+      "origNum": 32
     },
     {
       "num": 33,
@@ -739,7 +771,8 @@
       "answer": "A",
       "type": "single",
       "id": 33,
-      "images": []
+      "images": [],
+      "origNum": 33
     },
     {
       "num": 34,
@@ -765,7 +798,8 @@
       "answer": "B",
       "type": "single",
       "id": 34,
-      "images": []
+      "images": [],
+      "origNum": 34
     },
     {
       "num": 35,
@@ -791,7 +825,8 @@
       "answer": "C",
       "type": "single",
       "id": 35,
-      "images": []
+      "images": [],
+      "origNum": 35
     },
     {
       "num": 36,
@@ -817,7 +852,8 @@
       "answer": "B",
       "type": "single",
       "id": 36,
-      "images": []
+      "images": [],
+      "origNum": 36
     },
     {
       "num": 37,
@@ -843,7 +879,8 @@
       "answer": "C",
       "type": "single",
       "id": 37,
-      "images": []
+      "images": [],
+      "origNum": 37
     },
     {
       "num": 38,
@@ -869,7 +906,8 @@
       "answer": "C",
       "type": "single",
       "id": 38,
-      "images": []
+      "images": [],
+      "origNum": 38
     },
     {
       "num": 39,
@@ -895,7 +933,8 @@
       "answer": "B",
       "type": "single",
       "id": 39,
-      "images": []
+      "images": [],
+      "origNum": 39
     },
     {
       "num": 40,
@@ -921,7 +960,8 @@
       "answer": "C",
       "type": "single",
       "id": 40,
-      "images": []
+      "images": [],
+      "origNum": 40
     },
     {
       "num": 41,
@@ -947,7 +987,8 @@
       "answer": "D",
       "type": "single",
       "id": 41,
-      "images": []
+      "images": [],
+      "origNum": 41
     },
     {
       "num": 42,
@@ -973,7 +1014,8 @@
       "answer": "C",
       "type": "single",
       "id": 42,
-      "images": []
+      "images": [],
+      "origNum": 42
     },
     {
       "num": 43,
@@ -999,7 +1041,8 @@
       "answer": "A",
       "type": "single",
       "id": 43,
-      "images": []
+      "images": [],
+      "origNum": 43
     },
     {
       "num": 44,
@@ -1025,7 +1068,8 @@
       "answer": "BCD",
       "type": "multi",
       "id": 44,
-      "images": []
+      "images": [],
+      "origNum": 44
     },
     {
       "num": 45,
@@ -1051,7 +1095,8 @@
       "answer": "ABC",
       "type": "multi",
       "id": 45,
-      "images": []
+      "images": [],
+      "origNum": 45
     },
     {
       "num": 46,
@@ -1060,7 +1105,8 @@
       "answer": "错误",
       "type": "tf",
       "id": 46,
-      "images": []
+      "images": [],
+      "origNum": 46
     },
     {
       "num": 47,
@@ -1069,7 +1115,8 @@
       "answer": "错误",
       "type": "tf",
       "id": 47,
-      "images": []
+      "images": [],
+      "origNum": 47
     },
     {
       "num": 48,
@@ -1078,7 +1125,8 @@
       "answer": "正确",
       "type": "tf",
       "id": 48,
-      "images": []
+      "images": [],
+      "origNum": 48
     },
     {
       "num": 49,
@@ -1087,7 +1135,8 @@
       "answer": "错误",
       "type": "tf",
       "id": 49,
-      "images": []
+      "images": [],
+      "origNum": 49
     },
     {
       "num": 50,
@@ -1096,10 +1145,11 @@
       "answer": "错误",
       "type": "tf",
       "id": 50,
-      "images": []
+      "images": [],
+      "origNum": 50
     },
     {
-      "num": 52,
+      "num": 51,
       "stem": "现代集成电路使用的半导体材料通常是_____。",
       "options": [
         {
@@ -1121,11 +1171,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 52,
-      "images": []
+      "id": 51,
+      "images": [],
+      "origNum": 52
     },
     {
-      "num": 53,
+      "num": 52,
       "stem": "如一个集成电路芯片包含 20 万个电子元件，则它属于_____集成电路。",
       "options": [
         {
@@ -1147,11 +1198,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 53,
-      "images": []
+      "id": 52,
+      "images": [],
+      "origNum": 53
     },
     {
-      "num": 54,
+      "num": 53,
       "stem": "目前计算机所采用的主要元器件是_____。",
       "options": [
         {
@@ -1173,11 +1225,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 54,
-      "images": []
+      "id": 53,
+      "images": [],
+      "origNum": 54
     },
     {
-      "num": 55,
+      "num": 54,
       "stem": "某显示器的分辨率是 1024×768，它的含义是______。",
       "options": [
         {
@@ -1199,11 +1252,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 55,
-      "images": []
+      "id": 54,
+      "images": [],
+      "origNum": 55
     },
     {
-      "num": 56,
+      "num": 55,
       "stem": "摩尔定律是指_______。",
       "options": [
         {
@@ -1225,11 +1279,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 56,
-      "images": []
+      "id": 55,
+      "images": [],
+      "origNum": 56
     },
     {
-      "num": 57,
+      "num": 56,
       "stem": "下列说法中不正确的是_______。",
       "options": [
         {
@@ -1251,11 +1306,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 57,
-      "images": []
+      "id": 56,
+      "images": [],
+      "origNum": 57
     },
     {
-      "num": 58,
+      "num": 57,
       "stem": "衡量微处理器芯片性能好坏的指标是_______。",
       "options": [
         {
@@ -1277,11 +1333,12 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 58,
-      "images": []
+      "id": 57,
+      "images": [],
+      "origNum": 58
     },
     {
-      "num": 59,
+      "num": 58,
       "stem": "衡量存储设备性能的指标包括_______。",
       "options": [
         {
@@ -1303,38 +1360,42 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 59,
-      "images": []
+      "id": 58,
+      "images": [],
+      "origNum": 59
     },
     {
-      "num": 60,
+      "num": 59,
       "stem": "计算机可以用统一的形式存储各种类型的数据。（）",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 60,
-      "images": []
+      "id": 59,
+      "images": [],
+      "origNum": 60
     },
     {
-      "num": 61,
+      "num": 60,
       "stem": "电子元器件的发展经历了电子管、晶体管、中小规模集成电路和大规模超大规模集成电路四个年代，这也决定了计算机发展的四个年代。（）",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 61,
-      "images": []
+      "id": 60,
+      "images": [],
+      "origNum": 61
     },
     {
-      "num": 62,
+      "num": 61,
       "stem": "集成电路的发展将永远遵守摩尔定律。（）",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 62,
-      "images": []
+      "id": 61,
+      "images": [],
+      "origNum": 62
     },
     {
-      "num": 63,
+      "num": 62,
       "stem": "根据两个一位二进制数的加法运算规则，其和为 1 的正确表述为________。",
       "options": [
         {
@@ -1356,11 +1417,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 63,
-      "images": []
+      "id": 62,
+      "images": [],
+      "origNum": 63
     },
     {
-      "num": 64,
+      "num": 63,
       "stem": "根据两个一位二进制数的加法运算规则，其进位为 1 的正确表述为________。",
       "options": [
         {
@@ -1382,11 +1444,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 64,
-      "images": []
+      "id": 63,
+      "images": [],
+      "origNum": 64
     },
     {
-      "num": 65,
+      "num": 64,
       "stem": "下列说法正确的是______。",
       "options": [
         {
@@ -1408,11 +1471,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 65,
-      "images": []
+      "id": 64,
+      "images": [],
+      "origNum": 65
     },
     {
-      "num": 66,
+      "num": 65,
       "stem": "逻辑运算是最基本的基于“真/假”值的运算，也可以被看作是基于“1/0”的运算，1 为真，0 为假。关于基本逻辑运算，下列说法不正确的是_____。",
       "options": [
         {
@@ -1434,11 +1498,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 66,
-      "images": []
+      "id": 65,
+      "images": [],
+      "origNum": 66
     },
     {
-      "num": 67,
+      "num": 66,
       "stem": "已知：M、N 和 K 的值只能有一个 1，其他为 0，并且满足下列所有逻辑式：( (M     AND        (NOT          K))        OR     ((NOT       M)     AND     K) ) = 1(NOT     N)         AND     ((M         AND        (NOT     K))       OR     ((NOT     M)   ANDK))) = 1(NOT     N)         AND     (NOT          K) = 1问：M、N、K 的值为__________。",
       "options": [
         {
@@ -1460,11 +1525,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 67,
-      "images": []
+      "id": 66,
+      "images": [],
+      "origNum": 67
     },
     {
-      "num": 68,
+      "num": 67,
       "stem": "有关加法器,关于 Si 和 Ci+1 的逻辑运算式如下：Si = (Ai        XOR         Bi)     XOR         CiCi+1 = (Ai        AND         Bi)         OR        ((Ai    XOR        Bi)     AND     Ci)问：如果 Ai = 1，Bi = 0，Ci = 0，则 Si，Ci+1 的值为________。",
       "options": [
         {
@@ -1486,11 +1552,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 68,
-      "images": []
+      "id": 67,
+      "images": [],
+      "origNum": 68
     },
     {
-      "num": 69,
+      "num": 68,
       "stem": "有关加法器,关于 Si 和 Ci+1 的逻辑运算式如下：Si = (Ai     XOR     Bi)     XOR    CiCi+1 = (Ai     AND     Bi)     OR    ((Ai   XOR   Bi)   AND   Ci)问：如果 Ai = 1，Bi = 1，Ci = 1，则 Si，Ci+1 的值为________。",
       "options": [
         {
@@ -1512,11 +1579,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 69,
-      "images": []
+      "id": 68,
+      "images": [],
+      "origNum": 69
     },
     {
-      "num": 70,
+      "num": 69,
       "stem": "若用 8 位 0，1 表示一个二进制数，其中 1 位即最高位为符号位，其余 7位为数值位。(+15)10 的原码、反码和补码表示，正确的是________。",
       "options": [
         {
@@ -1538,11 +1606,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 70,
-      "images": []
+      "id": 69,
+      "images": [],
+      "origNum": 70
     },
     {
-      "num": 71,
+      "num": 70,
       "stem": "若用 8 位 0，1 表示一个二进制数，其中 1 位即最高位为符号位，其余 7位为数值位。 (-18)10 的原码、反码和补码表示，正确的是________。",
       "options": [
         {
@@ -1564,11 +1633,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 71,
-      "images": []
+      "id": 70,
+      "images": [],
+      "origNum": 71
     },
     {
-      "num": 72,
+      "num": 71,
       "stem": "若用 5 位 0，1 表示一个二进制数，其中 1 位即最高位为符号位，其余 4位为数值位。若要进行 11 - 4 的操作，可转换为 11 + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。",
       "options": [
         {
@@ -1590,11 +1660,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 72,
-      "images": []
+      "id": 71,
+      "images": [],
+      "origNum": 72
     },
     {
-      "num": 73,
+      "num": 72,
       "stem": "若用 5 位 0，1 表示一个二进制数，其中 1 位即最高位为符号位，其余 4位为数值位。若要进行-7 - 4 的操作，可转换为(-7) + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。",
       "options": [
         {
@@ -1616,11 +1687,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 73,
-      "images": []
+      "id": 72,
+      "images": [],
+      "origNum": 73
     },
     {
-      "num": 74,
+      "num": 73,
       "stem": "若用 5 位 0，1 表示一个二进制数，其中 1 位即最高位为符号位，其余 4位为数值位。若要进行-7 - 13 的操作，可转换为(-7) + (-13)的操作，采用补码进行运算，下列运算式及结果正确的是________。",
       "options": [
         {
@@ -1642,11 +1714,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 74,
-      "images": []
+      "id": 73,
+      "images": [],
+      "origNum": 74
     },
     {
-      "num": 75,
+      "num": 74,
       "stem": "下面关于计算机中定点数与浮点数的一些叙述，正确的是________。",
       "options": [
         {
@@ -1668,11 +1741,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 75,
-      "images": []
+      "id": 74,
+      "images": [],
+      "origNum": 75
     },
     {
-      "num": 76,
+      "num": 75,
       "stem": "做无符号二进制加法：(11001010)2+(00001001)2=________。",
       "options": [
         {
@@ -1694,11 +1768,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 76,
-      "images": []
+      "id": 75,
+      "images": [],
+      "origNum": 76
     },
     {
-      "num": 77,
+      "num": 76,
       "stem": "做无符号二进制减法：(11001010)2—(00001001)2=________。",
       "options": [
         {
@@ -1720,11 +1795,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 77,
-      "images": []
+      "id": 76,
+      "images": [],
+      "origNum": 77
     },
     {
-      "num": 78,
+      "num": 77,
       "stem": "十进制数“－43”用 8 位二进制补码表示为________。",
       "options": [
         {
@@ -1746,11 +1822,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 78,
-      "images": []
+      "id": 77,
+      "images": [],
+      "origNum": 78
     },
     {
-      "num": 79,
+      "num": 78,
       "stem": "有一个字节的二进制编码为 11111111，如将其作为带符号整数的补码，它所表示的整数为________。",
       "options": [
         {
@@ -1772,11 +1849,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 79,
-      "images": []
+      "id": 78,
+      "images": [],
+      "origNum": 79
     },
     {
-      "num": 80,
+      "num": 79,
       "stem": "十进制负数-61 的 16 位二进制原码表示是________。",
       "options": [
         {
@@ -1798,11 +1876,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 80,
-      "images": []
+      "id": 79,
+      "images": [],
+      "origNum": 80
     },
     {
-      "num": 81,
+      "num": 80,
       "stem": "一个补码由两个“0”和两个“1”组成，那么它的十进制最小值是多少________。",
       "options": [
         {
@@ -1824,11 +1903,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 81,
-      "images": []
+      "id": 80,
+      "images": [],
+      "origNum": 81
     },
     {
-      "num": 82,
+      "num": 81,
       "stem": "十进制数-52 用 8 位二进制补码表示为_______。",
       "options": [
         {
@@ -1850,11 +1930,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 82,
-      "images": []
+      "id": 81,
+      "images": [],
+      "origNum": 82
     },
     {
-      "num": 83,
+      "num": 82,
       "stem": "二进制正数的补码______。",
       "options": [
         {
@@ -1876,11 +1957,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 83,
-      "images": []
+      "id": 82,
+      "images": [],
+      "origNum": 83
     },
     {
-      "num": 84,
+      "num": 83,
       "stem": "长度为 1 个字节的二进制整数，若采用补码表示，且由 5 个“1”和 3 个“0”组成，则可表示的最小十进制整数为________。",
       "options": [
         {
@@ -1902,11 +1984,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 84,
-      "images": []
+      "id": 83,
+      "images": [],
+      "origNum": 84
     },
     {
-      "num": 85,
+      "num": 84,
       "stem": "一个 8 位补码由 4 个“1”和 4 个“0”组成，则可表示的最大十进制整数为_______。",
       "options": [
         {
@@ -1928,11 +2011,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 85,
-      "images": []
+      "id": 84,
+      "images": [],
+      "origNum": 85
     },
     {
-      "num": 86,
+      "num": 85,
       "stem": "下列叙述中，正确的为 ________。",
       "options": [
         {
@@ -1954,11 +2038,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 86,
-      "images": []
+      "id": 85,
+      "images": [],
+      "origNum": 86
     },
     {
-      "num": 87,
+      "num": 86,
       "stem": "采用 8 位补码表示整数时，若符号位占一位，则-128 在计算机中表示为______。",
       "options": [
         {
@@ -1980,11 +2065,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 87,
-      "images": []
+      "id": 86,
+      "images": [],
+      "origNum": 87
     },
     {
-      "num": 88,
+      "num": 87,
       "stem": "补码 10110110 代表的十进制数是______。",
       "options": [
         {
@@ -2006,11 +2092,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 88,
-      "images": []
+      "id": 87,
+      "images": [],
+      "origNum": 88
     },
     {
-      "num": 89,
+      "num": 88,
       "stem": "已知字符‘A’的 ASCII 码是(41)16，则字符‘D’的 ASCII 码是______。",
       "options": [
         {
@@ -2032,11 +2119,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 89,
-      "images": []
+      "id": 88,
+      "images": [],
+      "origNum": 89
     },
     {
-      "num": 90,
+      "num": 89,
       "stem": "关于十进制 235，下列正确的是______。",
       "options": [
         {
@@ -2058,11 +2146,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 90,
-      "images": []
+      "id": 89,
+      "images": [],
+      "origNum": 90
     },
     {
-      "num": 91,
+      "num": 90,
       "stem": "在 GB2312-80 汉字编码标准中，有关汉字内码，下列说法不正确的是______。",
       "options": [
         {
@@ -2084,11 +2173,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 91,
-      "images": []
+      "id": 90,
+      "images": [],
+      "origNum": 91
     },
     {
-      "num": 92,
+      "num": 91,
       "stem": "关于汉字外码，下列说法不正确的是______。",
       "options": [
         {
@@ -2110,11 +2200,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 92,
-      "images": []
+      "id": 91,
+      "images": [],
+      "origNum": 92
     },
     {
-      "num": 93,
+      "num": 92,
       "stem": "已知如下电路,问该电路不能实现的功能为______。",
       "options": [
         {
@@ -2136,11 +2227,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 93,
-      "images": []
+      "id": 92,
+      "images": [],
+      "origNum": 93
     },
     {
-      "num": 94,
+      "num": 93,
       "stem": "已知如下电路,问该电路所实现的正确的逻辑运算为______。",
       "options": [
         {
@@ -2162,13 +2254,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 94,
+      "id": 93,
       "images": [
         "images/q94_61.jpeg"
-      ]
+      ],
+      "origNum": 94
     },
     {
-      "num": 95,
+      "num": 94,
       "stem": "已知如下电路,问该电路不能实现的功能为______。",
       "options": [
         {
@@ -2190,13 +2283,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 95,
+      "id": 94,
       "images": [
         "images/q95_62.png"
-      ]
+      ],
+      "origNum": 95
     },
     {
-      "num": 96,
+      "num": 95,
       "stem": "已知如下电路,问该电路所实现的正确的逻辑运算为______。",
       "options": [
         {
@@ -2218,13 +2312,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 96,
+      "id": 95,
       "images": [
         "images/q96_68.jpeg"
-      ]
+      ],
+      "origNum": 96
     },
     {
-      "num": 97,
+      "num": 96,
       "stem": "逻辑的符号化案例，启示我们________。",
       "options": [
         {
@@ -2246,11 +2341,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 97,
-      "images": []
+      "id": 96,
+      "images": [],
+      "origNum": 97
     },
     {
-      "num": 98,
+      "num": 97,
       "stem": "关于二进制算术运算，下列说法正确的是 。",
       "options": [
         {
@@ -2272,11 +2368,12 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 98,
-      "images": []
+      "id": 97,
+      "images": [],
+      "origNum": 98
     },
     {
-      "num": 99,
+      "num": 98,
       "stem": "下列叙述中，不正确的为 ________。",
       "options": [
         {
@@ -2298,11 +2395,12 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 99,
-      "images": []
+      "id": 98,
+      "images": [],
+      "origNum": 99
     },
     {
-      "num": 100,
+      "num": 99,
       "stem": "在 GB2312-80 汉字编码标准中，有关汉字内码，下列说法正确的是______。",
       "options": [
         {
@@ -2324,11 +2422,12 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 100,
-      "images": []
+      "id": 99,
+      "images": [],
+      "origNum": 100
     },
     {
-      "num": 101,
+      "num": 100,
       "stem": "已知电路如图，问该电路可以实现的功能为______。",
       "options": [
         {
@@ -2350,13 +2449,14 @@
       ],
       "answer": "ACD",
       "type": "multi",
-      "id": 101,
+      "id": 100,
       "images": [
         "images/q101_72.jpeg"
-      ]
+      ],
+      "origNum": 101
     },
     {
-      "num": 102,
+      "num": 101,
       "stem": "已知电路如图，问该电路可以实现的功能为______。",
       "options": [
         {
@@ -2378,103 +2478,114 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 102,
+      "id": 101,
       "images": [
         "images/q102_73.jpeg"
-      ]
+      ],
+      "origNum": 102
     },
     {
-      "num": 103,
+      "num": 102,
       "stem": "假设 M=1，N=0，K=1，则下列运算式的计算结果是 0。 ( M OR (NOT N)OR K) AND ( (NOT M) OR (N AND (NOT K) ) )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 103,
-      "images": []
+      "id": 102,
+      "images": [],
+      "origNum": 103
     },
     {
-      "num": 104,
+      "num": 103,
       "stem": "从语义层到硬件实现都可使用 0 和 1 表达与处理。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 104,
-      "images": []
+      "id": 103,
+      "images": [],
+      "origNum": 104
     },
     {
-      "num": 105,
+      "num": 104,
       "stem": "二进制正数 100010 和 11101 算术相减运算的结果为 11101。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 105,
-      "images": []
+      "id": 104,
+      "images": [],
+      "origNum": 105
     },
     {
-      "num": 106,
+      "num": 105,
       "stem": "两个符号位不同的补码相加，得到的结果会溢出。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 106,
-      "images": []
+      "id": 105,
+      "images": [],
+      "origNum": 106
     },
     {
-      "num": 107,
+      "num": 106,
       "stem": "大写字母 A 的 ASCII 码为 41H，小写字母 a 的 ASCII 码为 61H。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 107,
-      "images": []
+      "id": 106,
+      "images": [],
+      "origNum": 107
     },
     {
-      "num": 108,
+      "num": 107,
       "stem": "计算机处理汉字时，汉字的各种输入码又称为外码。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 108,
-      "images": []
+      "id": 107,
+      "images": [],
+      "origNum": 108
     },
     {
-      "num": 109,
+      "num": 108,
       "stem": "由于二进制数之间的算术运算无论加减乘除，都可以转化为若干步的加法运算来进行，因此加法器能够实现所有的二进制算术运算。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 109,
-      "images": []
+      "id": 108,
+      "images": [],
+      "origNum": 109
     },
     {
-      "num": 110,
+      "num": 109,
       "stem": "门电路只具备最基本的逻辑功能，CPU 是非常复杂的微处理器芯片，是不能利用门电路组合来实现的。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 110,
-      "images": []
+      "id": 109,
+      "images": [],
+      "origNum": 110
     },
     {
-      "num": 111,
+      "num": 110,
       "stem": "虽然计算机内部数据是按照二进制保存的，但所有数据处理和运算都是转换为十进制实现的，比如数据的输入和输出，这也是符合人们日常习惯的。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 111,
-      "images": []
+      "id": 110,
+      "images": [],
+      "origNum": 111
     },
     {
-      "num": 112,
+      "num": 111,
       "stem": "用低复杂度的芯片电路组合成高复杂度的芯片，并逐渐组合，功能越来越强，这种方法体现出计算机硬件系统的分层构造化思维。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 112,
-      "images": []
+      "id": 111,
+      "images": [],
+      "origNum": 112
     },
     {
-      "num": 113,
+      "num": 112,
       "stem": "一幅图像，若分辨率是 1024×1024 的，且每个像素所能表示的色彩是 16色彩色，此图像在没有压缩的情况下，存储容量是___MB。",
       "options": [
         {
@@ -2496,11 +2607,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 113,
-      "images": []
+      "id": 112,
+      "images": [],
+      "origNum": 113
     },
     {
-      "num": 114,
+      "num": 113,
       "stem": "一个递归算法必须包括",
       "options": [
         {
@@ -2522,11 +2634,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 114,
-      "images": []
+      "id": 113,
+      "images": [],
+      "origNum": 114
     },
     {
-      "num": 115,
+      "num": 114,
       "stem": "用递归是可以定义语言的。如表述命题逻辑的一种语言可以如下定义：(1) 一个命题是其值为真或假的一个判断语句；(2) 如果 X 是一个命题，Y 也是一个命题，则X   and  Y，  X or  Y，  not X 也都是一个命题；(3) 如果 X 是一个命题，则(X)也是一个命题，括号内的命题运算优先；(4) 命题由以上方式构造。若 X，Y，Z，M 等均是一个命题，问不符合上述递归定义的语句是",
       "options": [
         {
@@ -2548,11 +2661,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 115,
-      "images": []
+      "id": 114,
+      "images": [],
+      "origNum": 115
     },
     {
-      "num": 116,
+      "num": 115,
       "stem": "利用递推或递归思想求解如下题目： 斐波那契数列的定义，计算第 5 项F(5)的结果，下列说法不正确的是",
       "options": [
         {
@@ -2574,13 +2688,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 116,
+      "id": 115,
       "images": [
         "images/q116_84.png"
-      ]
+      ],
+      "origNum": 116
     },
     {
-      "num": 117,
+      "num": 116,
       "stem": "有一楼梯共 100 级，刚开始时你在第 1 级，若每次只能跨上一级或二级，要走上第 8 级，共有多少种走法",
       "options": [
         {
@@ -2602,11 +2717,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 117,
-      "images": []
+      "id": 116,
+      "images": [],
+      "origNum": 117
     },
     {
-      "num": 118,
+      "num": 117,
       "stem": "有一只经过训练的蜜蜂只能爬向右侧（正右，右上，右下）相邻的蜂房，其中，蜂房的结构如下所示，不能反向爬行。请计算蜜蜂从蜂房 1 爬到蜂房 7 的可能路线数是",
       "options": [
         {
@@ -2628,13 +2744,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 118,
+      "id": 117,
       "images": [
         "images/q118_85.png"
-      ]
+      ],
+      "origNum": 118
     },
     {
-      "num": 119,
+      "num": 118,
       "stem": "蟠桃记：喜欢西游记的同学肯定都知道悟空偷吃蟠桃的故事，你们一定都觉得这猴子太闹腾了，其实你们是有所不知：悟空是在研究一个数学问题！什么问题？他研究的问题是蟠桃一共有多少个！当时的情况是这样的： 第一天悟空吃掉桃子总数一半多一个，第二天又将剩下的桃子吃掉一半多一个，以后每天吃掉前一天剩下的一半多一个，到第 5 天准备吃的时候只剩下一个桃子。聪明的你，请帮悟空算一下，他第一天开始吃的时候桃子的个数是",
       "options": [
         {
@@ -2656,11 +2773,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 119,
-      "images": []
+      "id": 118,
+      "images": [],
+      "origNum": 119
     },
     {
-      "num": 120,
+      "num": 119,
       "stem": "在数学中 n！= 1 * 2 * 3 * 4 * ··· * n . 论述其递归关系归纳如下，不正确的是",
       "options": [
         {
@@ -2682,11 +2800,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 120,
-      "images": []
+      "id": 119,
+      "images": [],
+      "origNum": 120
     },
     {
-      "num": 121,
+      "num": 120,
       "stem": "求最大公约数的欧几里德的递归算法，下面说法不正确的是：",
       "options": [
         {
@@ -2708,13 +2827,14 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 121,
+      "id": 120,
       "images": [
         "images/q121_89.png"
-      ]
+      ],
+      "origNum": 121
     },
     {
-      "num": 122,
+      "num": 121,
       "stem": "冬冬有 12 块糖，如果每天至少吃 3 块，吃完为止，那么共有多少种不同的吃法？",
       "options": [
         {
@@ -2736,11 +2856,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 122,
-      "images": []
+      "id": 121,
+      "images": [],
+      "origNum": 122
     },
     {
-      "num": 123,
+      "num": 122,
       "stem": "以下属于递归算法优点的是",
       "options": [
         {
@@ -2762,11 +2883,12 @@
       ],
       "answer": "AC",
       "type": "multi",
-      "id": 123,
-      "images": []
+      "id": 122,
+      "images": [],
+      "origNum": 123
     },
     {
-      "num": 124,
+      "num": 123,
       "stem": "以下关于递归算法说法正确的是",
       "options": [
         {
@@ -2788,11 +2910,12 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 124,
-      "images": []
+      "id": 123,
+      "images": [],
+      "origNum": 124
     },
     {
-      "num": 125,
+      "num": 124,
       "stem": "关于“递归”，下列说法正确的是",
       "options": [
         {
@@ -2814,65 +2937,72 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 125,
-      "images": []
+      "id": 124,
+      "images": [],
+      "origNum": 125
     },
     {
-      "num": 126,
+      "num": 125,
       "stem": "递归常用于描述以相似方法重复事物的过程。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 126,
-      "images": []
+      "id": 125,
+      "images": [],
+      "origNum": 126
     },
     {
-      "num": 127,
+      "num": 126,
       "stem": "递归问题的求解一定含有递推过程。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 127,
-      "images": []
+      "id": 126,
+      "images": [],
+      "origNum": 127
     },
     {
-      "num": 128,
+      "num": 127,
       "stem": "递归程序执行效率高。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 128,
-      "images": []
+      "id": 127,
+      "images": [],
+      "origNum": 128
     },
     {
-      "num": 129,
+      "num": 128,
       "stem": "递归程序容易编写。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 129,
-      "images": []
+      "id": 128,
+      "images": [],
+      "origNum": 129
     },
     {
-      "num": 130,
+      "num": 129,
       "stem": "递归程序运行时占用系统资源少。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 130,
-      "images": []
+      "id": 129,
+      "images": [],
+      "origNum": 130
     },
     {
-      "num": 131,
+      "num": 130,
       "stem": "递归程序的运行一定要有使递归终止的条件。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 131,
-      "images": []
+      "id": 130,
+      "images": [],
+      "origNum": 131
     },
     {
-      "num": 132,
+      "num": 131,
       "stem": "下列______属于计算机外部设备。",
       "options": [
         {
@@ -2894,11 +3024,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 132,
-      "images": []
+      "id": 131,
+      "images": [],
+      "origNum": 132
     },
     {
-      "num": 133,
+      "num": 132,
       "stem": "以程序存储和程序控制为基础的计算机结构是由______提出的。",
       "options": [
         {
@@ -2920,11 +3051,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 133,
-      "images": []
+      "id": 132,
+      "images": [],
+      "origNum": 133
     },
     {
-      "num": 134,
+      "num": 133,
       "stem": "关于 CPU，下列说法正确的是______。",
       "options": [
         {
@@ -2946,11 +3078,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 134,
-      "images": []
+      "id": 133,
+      "images": [],
+      "origNum": 134
     },
     {
-      "num": 135,
+      "num": 134,
       "stem": "下列说法正确的是_______。",
       "options": [
         {
@@ -2972,11 +3105,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 135,
-      "images": []
+      "id": 134,
+      "images": [],
+      "origNum": 135
     },
     {
-      "num": 136,
+      "num": 135,
       "stem": "关于计算机硬件系统，下列说法正确的是_______。",
       "options": [
         {
@@ -2998,11 +3132,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 136,
-      "images": []
+      "id": 135,
+      "images": [],
+      "origNum": 136
     },
     {
-      "num": 137,
+      "num": 136,
       "stem": "关于电子计算机器的基本特征，下列说法正确的是_______。",
       "options": [
         {
@@ -3024,11 +3159,12 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 137,
-      "images": []
+      "id": 136,
+      "images": [],
+      "origNum": 137
     },
     {
-      "num": 138,
+      "num": 137,
       "stem": "计算机系统包括_____。",
       "options": [
         {
@@ -3050,29 +3186,32 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 138,
-      "images": []
+      "id": 137,
+      "images": [],
+      "origNum": 138
     },
     {
-      "num": 139,
+      "num": 138,
       "stem": "计算机的微处理器都是由美国 Inter 公司生产的。（）",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 139,
-      "images": []
+      "id": 138,
+      "images": [],
+      "origNum": 139
     },
     {
-      "num": 140,
+      "num": 139,
       "stem": "计算机的存储器都是永久性存储器，不需要供电维持。（）",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 140,
-      "images": []
+      "id": 139,
+      "images": [],
+      "origNum": 140
     },
     {
-      "num": 141,
+      "num": 140,
       "stem": "关于“冯.诺依曼计算机”的结构，下列说法正确的是___",
       "options": [
         {
@@ -3094,11 +3233,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 141,
-      "images": []
+      "id": 140,
+      "images": [],
+      "origNum": 141
     },
     {
-      "num": 142,
+      "num": 141,
       "stem": "内存中每个基本单位都被赋予一个序号，这个序号称为______。",
       "options": [
         {
@@ -3120,11 +3260,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 142,
-      "images": []
+      "id": 141,
+      "images": [],
+      "origNum": 142
     },
     {
-      "num": 143,
+      "num": 142,
       "stem": "在计算机中，要编辑一个已有的磁盘文件，则必须将文件读至______。",
       "options": [
         {
@@ -3146,11 +3287,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 143,
-      "images": []
+      "id": 142,
+      "images": [],
+      "origNum": 143
     },
     {
-      "num": 144,
+      "num": 143,
       "stem": "计算机中用于连接 CPU、内存、I/O 设备等部件的设备是________。",
       "options": [
         {
@@ -3172,11 +3314,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 144,
-      "images": []
+      "id": 143,
+      "images": [],
+      "origNum": 144
     },
     {
-      "num": 145,
+      "num": 144,
       "stem": "在 CPU 中，用来对数据进行各种算术运算和逻辑运算的执行单元是_______。",
       "options": [
         {
@@ -3198,11 +3341,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 145,
-      "images": []
+      "id": 144,
+      "images": [],
+      "origNum": 145
     },
     {
-      "num": 146,
+      "num": 145,
       "stem": "一条机器指令由______组成。",
       "options": [
         {
@@ -3224,11 +3368,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 146,
-      "images": []
+      "id": 145,
+      "images": [],
+      "origNum": 146
     },
     {
-      "num": 147,
+      "num": 146,
       "stem": "从功能上讲，计算机硬件主要由______部件组成。",
       "options": [
         {
@@ -3250,11 +3395,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 147,
-      "images": []
+      "id": 146,
+      "images": [],
+      "origNum": 147
     },
     {
-      "num": 148,
+      "num": 147,
       "stem": "下图是一个存储器的简单模型。围绕该存储器模型，下列说法不正确的是_____。",
       "options": [
         {
@@ -3276,13 +3422,14 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 148,
+      "id": 147,
       "images": [
         "images/q148_106.jpeg"
-      ]
+      ],
+      "origNum": 148
     },
     {
-      "num": 149,
+      "num": 148,
       "stem": "下图是一个存储器的简单模型，内容为 1010 的存储单元的地址编码 A1A0是_____。",
       "options": [
         {
@@ -3304,13 +3451,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 149,
+      "id": 148,
       "images": [
         "images/q148_106.jpeg"
-      ]
+      ],
+      "origNum": 149
     },
     {
-      "num": 150,
+      "num": 149,
       "stem": "下图是一个存储器的简单模型，A1A0 为 01 的存储单元，其内容D3D2D1D0 是_____。",
       "options": [
         {
@@ -3332,13 +3480,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 150,
+      "id": 149,
       "images": [
         "images/q148_106.jpeg"
-      ]
+      ],
+      "origNum": 150
     },
     {
-      "num": 151,
+      "num": 150,
       "stem": "下图是一个存储器的简单模型，当 A1A0=10 时，D5D4D3D2D1D0 的内容是_____。",
       "options": [
         {
@@ -3360,13 +3509,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 151,
+      "id": 150,
       "images": [
         "images/q151_110.jpeg"
-      ]
+      ],
+      "origNum": 151
     },
     {
-      "num": 152,
+      "num": 151,
       "stem": "下图是一个存储器的简单模型，当存储单元的内容是 100101 时，其存储单元的地址编码 A1A0 是_____。",
       "options": [
         {
@@ -3388,13 +3538,14 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 152,
+      "id": 151,
       "images": [
         "images/q151_110.jpeg"
-      ]
+      ],
+      "origNum": 152
     },
     {
-      "num": 153,
+      "num": 152,
       "stem": "下图是一个存储器的简单模型-与或阵列图，围绕该存储器模型，请写出由 A1、A0 产生 W3、W2、W1、W0 的逻辑表达式，书写正确的是_____。",
       "options": [
         {
@@ -3416,13 +3567,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 153,
+      "id": 152,
       "images": [
         "images/q153_114.jpeg"
-      ]
+      ],
+      "origNum": 153
     },
     {
-      "num": 154,
+      "num": 153,
       "stem": "下图是一个存储器的简单模型-与或阵列图，围绕该存储器模型，请写出由 W3、W2、W1、W0 产生 D4、D3、D2、D1、D0 的逻辑表达式，书写不正确的是_____。",
       "options": [
         {
@@ -3444,13 +3596,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 154,
+      "id": 153,
       "images": [
         "images/q153_114.jpeg"
-      ]
+      ],
+      "origNum": 154
     },
     {
-      "num": 155,
+      "num": 154,
       "stem": "已知一个存储器芯片 M 的 4 位二进制地址编码为 A3A2A1A0，其 8 条数据线为 D7D6D5D4D3D2D1D0，下列说法正确的是_____。",
       "options": [
         {
@@ -3472,11 +3625,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 155,
-      "images": []
+      "id": 154,
+      "images": [],
+      "origNum": 155
     },
     {
-      "num": 156,
+      "num": 155,
       "stem": "已知一个存储器芯片 M 的 4 位二进制地址编码为 A3A2A1A0，其 8 条数据线为 D7D6D5D4D3D2D1D0，如果需要构造 256 个存储单元且每个存储单元的字长为 16 位的存储器，问下列说法正确的是_____。",
       "options": [
         {
@@ -3498,11 +3652,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 156,
-      "images": []
+      "id": 155,
+      "images": [],
+      "origNum": 156
     },
     {
-      "num": 157,
+      "num": 156,
       "stem": "已知某机器的指令集合及指令格式如下图所示。关于存储器存放的内容，下列说法正确的是_____。",
       "options": [
         {
@@ -3524,13 +3679,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 157,
+      "id": 156,
       "images": [
         "images/q157_126.jpeg"
-      ]
+      ],
+      "origNum": 157
     },
     {
-      "num": 158,
+      "num": 157,
       "stem": "已知某机器的指令集合及指令格式如下图所示，则存储器 1 号存储单元中存放的指令功能是_____。",
       "options": [
         {
@@ -3552,13 +3708,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 158,
+      "id": 157,
       "images": [
         "images/q157_126.jpeg"
-      ]
+      ],
+      "origNum": 158
     },
     {
-      "num": 159,
+      "num": 158,
       "stem": "已知某机器的指令集合及指令格式如下图所示，则存储器 2 号存储单元中存放的指令功能是_____。",
       "options": [
         {
@@ -3580,13 +3737,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 159,
+      "id": 158,
       "images": [
         "images/q157_126.jpeg"
-      ]
+      ],
+      "origNum": 159
     },
     {
-      "num": 160,
+      "num": 159,
       "stem": "已知某机器的指令集合及指令格式如下图所示，该程序所能完成的计算是_____。",
       "options": [
         {
@@ -3608,13 +3766,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 160,
+      "id": 159,
       "images": [
         "images/q161_142.jpeg"
-      ]
+      ],
+      "origNum": 160
     },
     {
-      "num": 161,
+      "num": 160,
       "stem": "已知某机器的核心部件及其结构关系如图所示，保存下一条将要执行的指令地址的寄存器是_____。",
       "options": [
         {
@@ -3636,13 +3795,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 161,
+      "id": 160,
       "images": [
         "images/q161_142.jpeg"
-      ]
+      ],
+      "origNum": 161
     },
     {
-      "num": 162,
+      "num": 161,
       "stem": "已知某机器的核心部件及其结构关系如图所示，保存正在执行指令的寄存器是_____。",
       "options": [
         {
@@ -3664,13 +3824,14 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 162,
+      "id": 161,
       "images": [
         "images/q161_142.jpeg"
-      ]
+      ],
+      "origNum": 162
     },
     {
-      "num": 163,
+      "num": 162,
       "stem": "已知某机器的核心部件及其结构关系如图所示，当 CPU 在执行 0001000000001001 指令时，PC 的值是_____。",
       "options": [
         {
@@ -3692,13 +3853,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 163,
+      "id": 162,
       "images": [
         "images/q161_142.jpeg"
-      ]
+      ],
+      "origNum": 163
     },
     {
-      "num": 164,
+      "num": 163,
       "stem": "已知某机器的核心部件及其结构关系如图所示，当 CPU 在执行 0001000000001001 指令时，IR 的值是_____。",
       "options": [
         {
@@ -3720,13 +3882,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 164,
+      "id": 163,
       "images": [
         "images/q161_142.jpeg"
-      ]
+      ],
+      "origNum": 164
     },
     {
-      "num": 165,
+      "num": 164,
       "stem": "关于“存储程序”，下列说法正确的是_____。",
       "options": [
         {
@@ -3748,11 +3911,12 @@
       ],
       "answer": "ACD",
       "type": "multi",
-      "id": 165,
-      "images": []
+      "id": 164,
+      "images": [],
+      "origNum": 165
     },
     {
-      "num": 166,
+      "num": 165,
       "stem": "连接计算机各部件的一组公共通信线称为总线，它由______组成。",
       "options": [
         {
@@ -3774,11 +3938,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 166,
-      "images": []
+      "id": 165,
+      "images": [],
+      "origNum": 166
     },
     {
-      "num": 167,
+      "num": 166,
       "stem": "关于“存储在存储器中程序的执行”问题，下列说法正确的是_____。",
       "options": [
         {
@@ -3800,74 +3965,82 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 167,
-      "images": []
+      "id": 166,
+      "images": [],
+      "origNum": 167
     },
     {
-      "num": 168,
+      "num": 167,
       "stem": "冯·诺依曼提出了将程序和数据存储于存储器中，实现连续自动计算的现代计算机模型---冯·诺依曼计算机，促进了计算机技术由理论向实现的转变。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 168,
-      "images": []
+      "id": 167,
+      "images": [],
+      "origNum": 168
     },
     {
-      "num": 169,
+      "num": 168,
       "stem": "运算器完成算术运算和逻辑运算，指令的读取和分析由控制器负责。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 169,
-      "images": []
+      "id": 168,
+      "images": [],
+      "origNum": 169
     },
     {
-      "num": 170,
+      "num": 169,
       "stem": "以运算器为中心的计算机，在计算的同时还可支持输入、输出的并行工作。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 170,
-      "images": []
+      "id": 169,
+      "images": [],
+      "origNum": 170
     },
     {
-      "num": 171,
+      "num": 170,
       "stem": "要访问 1G 容量的存储器，一般需要有 30 条地址线提供地址编码。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 171,
-      "images": []
+      "id": 170,
+      "images": [],
+      "origNum": 171
     },
     {
-      "num": 172,
+      "num": 171,
       "stem": "CPU 中的 IR 寄存器用于存放下条指令的地址，PC 寄存器用于存放当前指令。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 172,
-      "images": []
+      "id": 171,
+      "images": [],
+      "origNum": 172
     },
     {
-      "num": 173,
+      "num": 172,
       "stem": "机器指令中地址码部分可以直接给出操作数，也可以给出操作数在内存的地址。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 173,
-      "images": []
+      "id": 172,
+      "images": [],
+      "origNum": 173
     },
     {
-      "num": 174,
+      "num": 173,
       "stem": "运算器和存储器是计算机 CPU 的两大重要组成部分。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 174,
-      "images": []
+      "id": 173,
+      "images": [],
+      "origNum": 174
     },
     {
-      "num": 175,
+      "num": 174,
       "stem": "当前正在运行的程序和数据存储在_____。",
       "options": [
         {
@@ -3889,20 +4062,22 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 175,
-      "images": []
+      "id": 174,
+      "images": [],
+      "origNum": 175
     },
     {
-      "num": 176,
+      "num": 175,
       "stem": "内存容量为 256 字节，其内存地址线是 8 位。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 176,
-      "images": []
+      "id": 175,
+      "images": [],
+      "origNum": 176
     },
     {
-      "num": 177,
+      "num": 176,
       "stem": "关于现代计算机系统，下列说法正确的是_____。",
       "options": [
         {
@@ -3924,11 +4099,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 177,
-      "images": []
+      "id": 176,
+      "images": [],
+      "origNum": 177
     },
     {
-      "num": 178,
+      "num": 177,
       "stem": "关于微型计算机的主机箱中有什么，下列说法正确的是_____。",
       "options": [
         {
@@ -3950,11 +4126,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 178,
-      "images": []
+      "id": 177,
+      "images": [],
+      "origNum": 178
     },
     {
-      "num": 179,
+      "num": 178,
       "stem": "关于“计算机软件”，下列说法正确的是_____。",
       "options": [
         {
@@ -3976,11 +4153,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 179,
-      "images": []
+      "id": 178,
+      "images": [],
+      "origNum": 179
     },
     {
-      "num": 180,
+      "num": 179,
       "stem": "关于“内存”，下列说法不正确的是_____。",
       "options": [
         {
@@ -4002,11 +4180,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 180,
-      "images": []
+      "id": 179,
+      "images": [],
+      "origNum": 180
     },
     {
-      "num": 181,
+      "num": 180,
       "stem": "CPU 每执行一条____，就完成一个最基本的算术逻辑运算或数据的存取操作。",
       "options": [
         {
@@ -4028,11 +4207,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 181,
-      "images": []
+      "id": 180,
+      "images": [],
+      "origNum": 181
     },
     {
-      "num": 182,
+      "num": 181,
       "stem": "提出以程序存储和程序控制为基础的计算机结构的科学家是",
       "options": [
         {
@@ -4054,11 +4234,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 182,
-      "images": []
+      "id": 181,
+      "images": [],
+      "origNum": 182
     },
     {
-      "num": 183,
+      "num": 182,
       "stem": "完整的计算机系统应包括______ 。",
       "options": [
         {
@@ -4080,11 +4261,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 183,
-      "images": []
+      "id": 182,
+      "images": [],
+      "origNum": 183
     },
     {
-      "num": 184,
+      "num": 183,
       "stem": "下列哪些是操作系统_____。",
       "options": [
         {
@@ -4106,29 +4288,32 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 184,
-      "images": []
+      "id": 183,
+      "images": [],
+      "origNum": 184
     },
     {
-      "num": 185,
+      "num": 184,
       "stem": "Windows10 是多用户多任务操作系统。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 185,
-      "images": []
+      "id": 184,
+      "images": [],
+      "origNum": 185
     },
     {
-      "num": 186,
+      "num": 185,
       "stem": "Windows 操作系统关机时，可以用鼠标选择“关机”选项，也可以直接关电源。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 186,
-      "images": []
+      "id": 185,
+      "images": [],
+      "origNum": 186
     },
     {
-      "num": 187,
+      "num": 186,
       "stem": "关于“存储体系”，下列说法正确并完整的是____",
       "options": [
         {
@@ -4150,11 +4335,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 187,
-      "images": []
+      "id": 186,
+      "images": [],
+      "origNum": 187
     },
     {
-      "num": 188,
+      "num": 187,
       "stem": "关于“操作系统”，下列说法不正确的是_____。",
       "options": [
         {
@@ -4176,11 +4362,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 188,
-      "images": []
+      "id": 187,
+      "images": [],
+      "origNum": 188
     },
     {
-      "num": 189,
+      "num": 188,
       "stem": "操作系统内存管理的基本思路下列说法错误的是_______。",
       "options": [
         {
@@ -4202,11 +4389,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 189,
-      "images": []
+      "id": 188,
+      "images": [],
+      "origNum": 189
     },
     {
-      "num": 190,
+      "num": 189,
       "stem": "操作系统有启动阶段、工作阶段和关闭阶段。下列工作不是关闭阶段的工作的是_______。",
       "options": [
         {
@@ -4228,11 +4416,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 190,
-      "images": []
+      "id": 189,
+      "images": [],
+      "origNum": 190
     },
     {
-      "num": 191,
+      "num": 190,
       "stem": "在使用计算机时，若直接通过断电的方式来关闭机器，会存在什么问题，下列说法正确的是_______。",
       "options": [
         {
@@ -4254,11 +4443,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 191,
-      "images": []
+      "id": 190,
+      "images": [],
+      "origNum": 191
     },
     {
-      "num": 192,
+      "num": 191,
       "stem": "关于装载进内存的程序，下列说法正确的是_______。",
       "options": [
         {
@@ -4280,11 +4470,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 192,
-      "images": []
+      "id": 191,
+      "images": [],
+      "origNum": 192
     },
     {
-      "num": 193,
+      "num": 192,
       "stem": "下列关于 BIOS 的描述，正确的是___________。",
       "options": [
         {
@@ -4306,11 +4497,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 193,
-      "images": []
+      "id": 192,
+      "images": [],
+      "origNum": 193
     },
     {
-      "num": 194,
+      "num": 193,
       "stem": "下列关于微机中 CMOS 设置程序的描述，错误的是___________。",
       "options": [
         {
@@ -4332,11 +4524,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 194,
-      "images": []
+      "id": 193,
+      "images": [],
+      "origNum": 194
     },
     {
-      "num": 195,
+      "num": 194,
       "stem": "关于 PC 机主板上的 CMOS 芯片，下面说法中正确的是________。",
       "options": [
         {
@@ -4358,11 +4551,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 195,
-      "images": []
+      "id": 194,
+      "images": [],
+      "origNum": 195
     },
     {
-      "num": 196,
+      "num": 195,
       "stem": "下面关于 I/O 操作的叙述中，错误的是________。",
       "options": [
         {
@@ -4384,11 +4578,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 196,
-      "images": []
+      "id": 195,
+      "images": [],
+      "origNum": 196
     },
     {
-      "num": 197,
+      "num": 196,
       "stem": "PC 机中的系统配置信息如硬盘的参数、当前时间、日期等，均保存在主板上使用电池供电的________存储器中。",
       "options": [
         {
@@ -4410,11 +4605,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 197,
-      "images": []
+      "id": 196,
+      "images": [],
+      "origNum": 197
     },
     {
-      "num": 198,
+      "num": 197,
       "stem": "计算机中能直接与 CPU 交换数据的存储器为______。",
       "options": [
         {
@@ -4436,11 +4632,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 198,
-      "images": []
+      "id": 197,
+      "images": [],
+      "origNum": 198
     },
     {
-      "num": 199,
+      "num": 198,
       "stem": "计算机中 ROM 的功能是______。",
       "options": [
         {
@@ -4462,11 +4659,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 199,
-      "images": []
+      "id": 198,
+      "images": [],
+      "origNum": 199
     },
     {
-      "num": 200,
+      "num": 199,
       "stem": "存储器体系由不同类型的存储器组成多层结构，按存取速度从快到慢的是_____。",
       "options": [
         {
@@ -4488,11 +4686,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 200,
-      "images": []
+      "id": 199,
+      "images": [],
+      "origNum": 200
     },
     {
-      "num": 201,
+      "num": 200,
       "stem": "计算机中采用 Cache 是基于________进行工作的。",
       "options": [
         {
@@ -4514,11 +4713,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 201,
-      "images": []
+      "id": 200,
+      "images": [],
+      "origNum": 201
     },
     {
-      "num": 202,
+      "num": 201,
       "stem": "你理解什么是云吗? 下列说法不正确的是_______。",
       "options": [
         {
@@ -4540,11 +4740,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 202,
-      "images": []
+      "id": 201,
+      "images": [],
+      "origNum": 202
     },
     {
-      "num": 203,
+      "num": 202,
       "stem": "下列关于存储器的叙述，正确的是___________。",
       "options": [
         {
@@ -4566,11 +4767,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 203,
-      "images": []
+      "id": 202,
+      "images": [],
+      "origNum": 203
     },
     {
-      "num": 204,
+      "num": 203,
       "stem": "关于计算机系统的工作过程，下列说法正确的是_______。",
       "options": [
         {
@@ -4592,11 +4794,12 @@
       ],
       "answer": "ACD",
       "type": "multi",
-      "id": 204,
-      "images": []
+      "id": 203,
+      "images": [],
+      "origNum": 204
     },
     {
-      "num": 205,
+      "num": 204,
       "stem": "下列哪些是操作系统启动阶段的工作_______。",
       "options": [
         {
@@ -4618,11 +4821,12 @@
       ],
       "answer": "ACD",
       "type": "multi",
-      "id": 205,
-      "images": []
+      "id": 204,
+      "images": [],
+      "origNum": 205
     },
     {
-      "num": 206,
+      "num": 205,
       "stem": "关于“磁盘”，下列说法正确的是_____。",
       "options": [
         {
@@ -4644,11 +4848,12 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 206,
-      "images": []
+      "id": 205,
+      "images": [],
+      "origNum": 206
     },
     {
-      "num": 207,
+      "num": 206,
       "stem": "下列关于“云”的说法正确的是_______。",
       "options": [
         {
@@ -4670,11 +4875,12 @@
       ],
       "answer": "AC",
       "type": "multi",
-      "id": 207,
-      "images": []
+      "id": 206,
+      "images": [],
+      "origNum": 207
     },
     {
-      "num": 208,
+      "num": 207,
       "stem": "关于操作系统体现了“分工-合作-协同”的基本思想，下面说法正确的是_____。",
       "options": [
         {
@@ -4696,74 +4902,82 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 208,
-      "images": []
+      "id": 207,
+      "images": [],
+      "origNum": 208
     },
     {
-      "num": 209,
+      "num": 208,
       "stem": "计算机软件是由操作系统和应用软件两大类组成的。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 209,
-      "images": []
+      "id": 208,
+      "images": [],
+      "origNum": 209
     },
     {
-      "num": 210,
+      "num": 209,
       "stem": "RAM 是随机访问存储器的缩写，具有非易失性，断电可以长期保存数据。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 210,
-      "images": []
+      "id": 209,
+      "images": [],
+      "origNum": 210
     },
     {
-      "num": 211,
+      "num": 210,
       "stem": "ROM 存储器是只读的，一般容量较小，用于存放重要程序或关键数据。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 211,
-      "images": []
+      "id": 210,
+      "images": [],
+      "origNum": 211
     },
     {
-      "num": 212,
+      "num": 211,
       "stem": "计算机外存容量较大，一般采用高速度的半导体存储器；而内存一般容量较小，采用低速度大容量的磁性材料存储器。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 212,
-      "images": []
+      "id": 211,
+      "images": [],
+      "origNum": 212
     },
     {
-      "num": 213,
+      "num": 212,
       "stem": "如果某计算机遭到计算机病毒感染，那么病毒有可能破坏了 CD-ROM 中的内容。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 213,
-      "images": []
+      "id": 212,
+      "images": [],
+      "origNum": 213
     },
     {
-      "num": 214,
+      "num": 213,
       "stem": "U 盘接入计算机相应接口后就能被识别和访问，这属于操作系统的管理功能之一。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 214,
-      "images": []
+      "id": 213,
+      "images": [],
+      "origNum": 214
     },
     {
-      "num": 215,
+      "num": 214,
       "stem": "BIOS 是磁盘上的重要存储器区域，完成操作系统的通电自启动任务。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 215,
-      "images": []
+      "id": 214,
+      "images": [],
+      "origNum": 215
     },
     {
-      "num": 216,
+      "num": 215,
       "stem": "操作系统是______。",
       "options": [
         {
@@ -4785,11 +4999,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 216,
-      "images": []
+      "id": 215,
+      "images": [],
+      "origNum": 216
     },
     {
-      "num": 217,
+      "num": 216,
       "stem": "从应用的角度看软件可分为两类：一是管理系统资源、提供常用基本操作的软件称为_________，二是为用户完成某项特定任务的软件称为应用软件。",
       "options": [
         {
@@ -4811,29 +5026,32 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 217,
-      "images": []
+      "id": 216,
+      "images": [],
+      "origNum": 217
     },
     {
-      "num": 218,
+      "num": 217,
       "stem": "因为机器语言是计算机能够直接识别和执行的唯一语言，所以所有计算机的机器语言都是相同的。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 218,
-      "images": []
+      "id": 217,
+      "images": [],
+      "origNum": 218
     },
     {
-      "num": 219,
+      "num": 218,
       "stem": "计算机的发展伴随的是计算机语言的发展，使计算机所能实现的功能也越来越多、越来越强大。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 219,
-      "images": []
+      "id": 218,
+      "images": [],
+      "origNum": 219
     },
     {
-      "num": 220,
+      "num": 219,
       "stem": "下列关于计算机语言的说法中，正确的是_____。",
       "options": [
         {
@@ -4855,11 +5073,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 220,
-      "images": []
+      "id": 219,
+      "images": [],
+      "origNum": 220
     },
     {
-      "num": 221,
+      "num": 220,
       "stem": "高级语言编写的程序必须将它转换成______程序，计算机才能直接执行。",
       "options": [
         {
@@ -4881,11 +5100,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 221,
-      "images": []
+      "id": 220,
+      "images": [],
+      "origNum": 221
     },
     {
-      "num": 222,
+      "num": 221,
       "stem": "程序设计语言分成机器语言、汇编语言和______3 大类。",
       "options": [
         {
@@ -4907,11 +5127,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 222,
-      "images": []
+      "id": 221,
+      "images": [],
+      "origNum": 222
     },
     {
-      "num": 223,
+      "num": 222,
       "stem": "把高级语言编写的源程序转换成机器语言程序的系统软件是______。",
       "options": [
         {
@@ -4933,11 +5154,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 223,
-      "images": []
+      "id": 222,
+      "images": [],
+      "origNum": 223
     },
     {
-      "num": 224,
+      "num": 223,
       "stem": "CPU 唯一能够执行的程序是用________编写的。",
       "options": [
         {
@@ -4959,11 +5181,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 224,
-      "images": []
+      "id": 223,
+      "images": [],
+      "origNum": 224
     },
     {
-      "num": 225,
+      "num": 224,
       "stem": "下列关于程序设计语言的说法中，正确的是______。",
       "options": [
         {
@@ -4985,11 +5208,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 225,
-      "images": []
+      "id": 224,
+      "images": [],
+      "origNum": 225
     },
     {
-      "num": 226,
+      "num": 225,
       "stem": "关于计算机语言，下列说法正确的是_____。",
       "options": [
         {
@@ -5011,11 +5235,12 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 226,
-      "images": []
+      "id": 225,
+      "images": [],
+      "origNum": 226
     },
     {
-      "num": 227,
+      "num": 226,
       "stem": "下列关于计算机软件说法中正确的是 ______。",
       "options": [
         {
@@ -5037,38 +5262,42 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 227,
-      "images": []
+      "id": 226,
+      "images": [],
+      "origNum": 227
     },
     {
-      "num": 228,
+      "num": 227,
       "stem": "计算技术，本质上讲可认为是将各种语义信息绑定于 0/1 及其之上的符号串，定义绑定规则形成协议或语言，然后通过实现协议解析或语言编译来实现计算能力的提升。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 228,
-      "images": []
+      "id": 227,
+      "images": [],
+      "origNum": 228
     },
     {
-      "num": 229,
+      "num": 228,
       "stem": "相比较而言，高级语言编程效率高，汇编语言编写的程序执行效率高。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 229,
-      "images": []
+      "id": 228,
+      "images": [],
+      "origNum": 229
     },
     {
-      "num": 230,
+      "num": 229,
       "stem": "C 语言和汇编语言都是高级语言。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 230,
-      "images": []
+      "id": 229,
+      "images": [],
+      "origNum": 230
     },
     {
-      "num": 231,
+      "num": 230,
       "stem": "关于算法的命题，下列说法不正确的是_____。",
       "options": [
         {
@@ -5090,11 +5319,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 231,
-      "images": []
+      "id": 230,
+      "images": [],
+      "origNum": 231
     },
     {
-      "num": 232,
+      "num": 231,
       "stem": "关于算法与程序、计算机语言之间的关系，下列说法不正确的是_____。",
       "options": [
         {
@@ -5116,11 +5346,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 232,
-      "images": []
+      "id": 231,
+      "images": [],
+      "origNum": 232
     },
     {
-      "num": 233,
+      "num": 232,
       "stem": "关于算法下列说法正确的是_____",
       "options": [
         {
@@ -5142,11 +5373,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 233,
-      "images": []
+      "id": 232,
+      "images": [],
+      "origNum": 233
     },
     {
-      "num": 234,
+      "num": 233,
       "stem": "关于算法的特性，下列说法不正确的是_____。",
       "options": [
         {
@@ -5168,11 +5400,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 234,
-      "images": []
+      "id": 233,
+      "images": [],
+      "origNum": 234
     },
     {
-      "num": 235,
+      "num": 234,
       "stem": "关于算法下列说法正确的是_____。",
       "options": [
         {
@@ -5194,11 +5427,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 235,
-      "images": []
+      "id": 234,
+      "images": [],
+      "origNum": 235
     },
     {
-      "num": 236,
+      "num": 235,
       "stem": "关于算法确定性下列说法正确的是_____。",
       "options": [
         {
@@ -5220,11 +5454,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 236,
-      "images": []
+      "id": 235,
+      "images": [],
+      "origNum": 236
     },
     {
-      "num": 237,
+      "num": 236,
       "stem": "关于算法下列说法不正确的是_____。",
       "options": [
         {
@@ -5246,11 +5481,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 237,
-      "images": []
+      "id": 236,
+      "images": [],
+      "origNum": 237
     },
     {
-      "num": 238,
+      "num": 237,
       "stem": "哥尼斯堡七桥问题的路径能够找到吗？_____。",
       "options": [
         {
@@ -5272,11 +5508,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 238,
-      "images": []
+      "id": 237,
+      "images": [],
+      "origNum": 238
     },
     {
-      "num": 239,
+      "num": 238,
       "stem": "参见下图，增加哪条边，使得能够找到经过每一条边，且每条边仅经过一次、最后又回到原出发点的路径呢？_____",
       "options": [
         {
@@ -5298,13 +5535,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 239,
+      "id": 238,
       "images": [
         "images/q246_209.png"
-      ]
+      ],
+      "origNum": 239
     },
     {
-      "num": 240,
+      "num": 239,
       "stem": "下列哪些问题可应用求解 TSP 的算法，最正确的是_____。",
       "options": [
         {
@@ -5326,11 +5564,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 240,
-      "images": []
+      "id": 239,
+      "images": [],
+      "origNum": 240
     },
     {
-      "num": 241,
+      "num": 240,
       "stem": "下面所示的图(1)和图(2)，问能否找到走遍每一座桥，且每座桥仅走过一次的路径呢？_____",
       "options": [
         {
@@ -5352,13 +5591,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 241,
+      "id": 240,
       "images": [
         "images/q241_200.png"
-      ]
+      ],
+      "origNum": 241
     },
     {
-      "num": 242,
+      "num": 241,
       "stem": "给定如下的图(1)~图(5)，不能实现一笔画是_____。",
       "options": [
         {
@@ -5380,13 +5620,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 242,
+      "id": 241,
       "images": [
         "images/q242_204.jpeg"
-      ]
+      ],
+      "origNum": 242
     },
     {
-      "num": 243,
+      "num": 242,
       "stem": "下面是某游艺宫的平面图，它由五个厅组成，每两厅之间有门相通，整个游艺宫有一个入口和一个出口。问是否有一条游玩路线，从入口进，从出口出，一次不重复地通过每一个门，下列说法正确的是_____。",
       "options": [
         {
@@ -5408,13 +5649,14 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 243,
+      "id": 242,
       "images": [
         "images/q243_205.png"
-      ]
+      ],
+      "origNum": 243
     },
     {
-      "num": 244,
+      "num": 243,
       "stem": "关于 TSP 问题的遍历算法和贪心算法，下列说法正确的是_____。",
       "options": [
         {
@@ -5436,11 +5678,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 244,
-      "images": []
+      "id": 243,
+      "images": [],
+      "origNum": 244
     },
     {
-      "num": 245,
+      "num": 244,
       "stem": "对河流隔开的 m 块陆地上建造的 n 座桥梁，若要找到走遍这 n 座桥且只允许走过每座桥一次最后又回到原出发点的路径，则需满足以下条件_____。",
       "options": [
         {
@@ -5462,11 +5705,12 @@
       ],
       "answer": "AC",
       "type": "multi",
-      "id": 245,
-      "images": []
+      "id": 244,
+      "images": [],
+      "origNum": 245
     },
     {
-      "num": 246,
+      "num": 245,
       "stem": "下面所示的图，能否找到经过每一条边，且每条边仅经过一次、最后又回到原出发点的路径，下列说法中正确的是_____。",
       "options": [
         {
@@ -5488,13 +5732,14 @@
       ],
       "answer": "BD",
       "type": "multi",
-      "id": 246,
+      "id": 245,
       "images": [
         "images/q239_196.png"
-      ]
+      ],
+      "origNum": 246
     },
     {
-      "num": 247,
+      "num": 246,
       "stem": "对河流隔开的 m 块陆地上建造的 n 座桥梁，若要找到走遍这 n 座桥且只许走过每座桥一次的路径，则需满足以下条件_____。",
       "options": [
         {
@@ -5516,11 +5761,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 247,
-      "images": []
+      "id": 246,
+      "images": [],
+      "origNum": 247
     },
     {
-      "num": 248,
+      "num": 247,
       "stem": "哥尼斯堡七桥问题，推而广之就是 m 个顶点 n 条边的图的“一笔画”问题，假设图是连通的，如果有 2 个点的度数为奇数，我们可以得出如下结论，正确的是_____",
       "options": [
         {
@@ -5542,11 +5788,12 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 248,
-      "images": []
+      "id": 247,
+      "images": [],
+      "origNum": 248
     },
     {
-      "num": 249,
+      "num": 248,
       "stem": "算法类问题求解首先要进行数学建模，即用数学语言对问题进行抽象。下列说法正确的是_________。",
       "options": [
         {
@@ -5568,11 +5815,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 249,
-      "images": []
+      "id": 248,
+      "images": [],
+      "origNum": 249
     },
     {
-      "num": 250,
+      "num": 249,
       "stem": "某算法的时间复杂度为 O(n^2)，表明该算法的_____。(注：n^2 表示 n的平方)",
       "options": [
         {
@@ -5594,146 +5842,162 @@
       ],
       "answer": "BC",
       "type": "multi",
-      "id": 250,
-      "images": []
+      "id": 249,
+      "images": [],
+      "origNum": 250
     },
     {
-      "num": 251,
+      "num": 250,
       "stem": "算法是一个有穷规则的集合，是求解问题的方法和步骤。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 251,
-      "images": []
+      "id": 250,
+      "images": [],
+      "origNum": 251
     },
     {
-      "num": 252,
+      "num": 251,
       "stem": "程序=算法+数据结构，算法是程序的灵魂。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 252,
-      "images": []
+      "id": 251,
+      "images": [],
+      "origNum": 252
     },
     {
-      "num": 253,
+      "num": 252,
       "stem": "算法的“输入”和“输出”可以是零个或多个。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 253,
-      "images": []
+      "id": 252,
+      "images": [],
+      "origNum": 253
     },
     {
-      "num": 254,
+      "num": 253,
       "stem": "算法的“能行性”是指算法中有待执行的运算和操作必须是相当基本的。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 254,
-      "images": []
+      "id": 253,
+      "images": [],
+      "origNum": 254
     },
     {
-      "num": 255,
+      "num": 254,
       "stem": "算法思想只能用流程图或计算机语言表达。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 255,
-      "images": []
+      "id": 254,
+      "images": [],
+      "origNum": 255
     },
     {
-      "num": 256,
+      "num": 255,
       "stem": "由一个算法可以解决的问题属算法类问题。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 256,
-      "images": []
+      "id": 255,
+      "images": [],
+      "origNum": 256
     },
     {
-      "num": 257,
+      "num": 256,
       "stem": "求最大公约数的辗转相除法和相减法原理上是一致的。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 257,
-      "images": []
+      "id": 256,
+      "images": [],
+      "origNum": 257
     },
     {
-      "num": 258,
+      "num": 257,
       "stem": "“哥尼斯堡七桥”问题是讨论图中每个顶点经过一次且仅经过一次的问题。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 258,
-      "images": []
+      "id": 257,
+      "images": [],
+      "origNum": 258
     },
     {
-      "num": 259,
+      "num": 258,
       "stem": "TSP 问题仅讨论图中每条边仅经过一次的问题。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 259,
-      "images": []
+      "id": 258,
+      "images": [],
+      "origNum": 259
     },
     {
-      "num": 260,
+      "num": 259,
       "stem": "数学建模就是用数学语言描述实际问题现象的过程，即建立数学模型的过程。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 260,
-      "images": []
+      "id": 259,
+      "images": [],
+      "origNum": 260
     },
     {
-      "num": 261,
+      "num": 260,
       "stem": "求解同一个问题所采用的不同算法策略其结果都是一样的。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 261,
-      "images": []
+      "id": 260,
+      "images": [],
+      "origNum": 261
     },
     {
-      "num": 262,
+      "num": 261,
       "stem": "求解同一个问题所采用的不同算法策略其数据结构及其运算规则可能是不同的。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 262,
-      "images": []
+      "id": 261,
+      "images": [],
+      "origNum": 262
     },
     {
-      "num": 263,
+      "num": 262,
       "stem": "同一个算法可以用不同的计算机语言实现。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 263,
-      "images": []
+      "id": 262,
+      "images": [],
+      "origNum": 263
     },
     {
-      "num": 264,
+      "num": 263,
       "stem": "算法的模拟与分析讨论的是算法的“正确性”和“能行性”。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 264,
-      "images": []
+      "id": 263,
+      "images": [],
+      "origNum": 264
     },
     {
-      "num": 265,
+      "num": 264,
       "stem": "算法的复杂性指人是算法的时间复杂性。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 265,
-      "images": []
+      "id": 264,
+      "images": [],
+      "origNum": 265
     },
     {
-      "num": 266,
+      "num": 265,
       "stem": "WWW 的全称为_____。",
       "options": [
         {
@@ -5755,11 +6019,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 266,
-      "images": []
+      "id": 265,
+      "images": [],
+      "origNum": 266
     },
     {
-      "num": 267,
+      "num": 266,
       "stem": "FTP 协议是 Internet 常用的应用层协议,它通过_____协议提供服务,它是基于 Client/Server 结构通信的。",
       "options": [
         {
@@ -5781,11 +6046,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 267,
-      "images": []
+      "id": 266,
+      "images": [],
+      "origNum": 267
     },
     {
-      "num": 268,
+      "num": 267,
       "stem": "关于“电子邮件”,下列说法正确的是_____。",
       "options": [
         {
@@ -5807,11 +6073,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 268,
-      "images": []
+      "id": 267,
+      "images": [],
+      "origNum": 268
     },
     {
-      "num": 269,
+      "num": 268,
       "stem": "关于“电子邮件”,下列说法正确的是_____。",
       "options": [
         {
@@ -5833,11 +6100,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 269,
-      "images": []
+      "id": 268,
+      "images": [],
+      "origNum": 269
     },
     {
-      "num": 270,
+      "num": 269,
       "stem": "通常,在 Internet 上用于收发电子邮件的协议是_____。",
       "options": [
         {
@@ -5859,11 +6127,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 270,
-      "images": []
+      "id": 269,
+      "images": [],
+      "origNum": 270
     },
     {
-      "num": 271,
+      "num": 270,
       "stem": "URL 是指_____。",
       "options": [
         {
@@ -5885,11 +6154,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 271,
-      "images": []
+      "id": 270,
+      "images": [],
+      "origNum": 271
     },
     {
-      "num": 272,
+      "num": 271,
       "stem": "URL 由以下各部分组成_____。",
       "options": [
         {
@@ -5911,11 +6181,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 272,
-      "images": []
+      "id": 271,
+      "images": [],
+      "origNum": 272
     },
     {
-      "num": 273,
+      "num": 272,
       "stem": "关于 URL 的作用,下列说法不正确的是_____。",
       "options": [
         {
@@ -5937,11 +6208,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 273,
-      "images": []
+      "id": 272,
+      "images": [],
+      "origNum": 273
     },
     {
-      "num": 274,
+      "num": 273,
       "stem": "信息的发送者、接收者和传输媒体在计算机网络中分别被称为_____。",
       "options": [
         {
@@ -5963,11 +6235,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 274,
-      "images": []
+      "id": 273,
+      "images": [],
+      "origNum": 274
     },
     {
-      "num": 275,
+      "num": 274,
       "stem": "图中给出了用不同信号表达 0 和 1 的方法。①②③都是连续信号,即用不同频率的不同波形表达 0 和 1,随时间发送不同波形,即是传输一串 0 和 1。问:①②③传输的信息分别是_____。",
       "options": [
         {
@@ -5989,13 +6262,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 275,
+      "id": 274,
       "images": [
         "images/q275_229.jpeg"
-      ]
+      ],
+      "origNum": 275
     },
     {
-      "num": 276,
+      "num": 275,
       "stem": "图中②表示的 0 信号的频率,比表示 1 信号的频率_____。",
       "options": [
         {
@@ -6017,13 +6291,14 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 276,
+      "id": 275,
       "images": [
         "images/q275_229.jpeg"
-      ]
+      ],
+      "origNum": 276
     },
     {
-      "num": 277,
+      "num": 276,
       "stem": "图中给出了用不同信号表达 0 和 1 的方法。问图中③是用_____表达 0 和 1。",
       "options": [
         {
@@ -6045,13 +6320,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 277,
+      "id": 276,
       "images": [
         "images/q275_229.jpeg"
-      ]
+      ],
+      "origNum": 277
     },
     {
-      "num": 278,
+      "num": 277,
       "stem": "国际标准化组织的英文简称为_____。",
       "options": [
         {
@@ -6073,11 +6349,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 278,
-      "images": []
+      "id": 277,
+      "images": [],
+      "origNum": 278
     },
     {
-      "num": 279,
+      "num": 278,
       "stem": "国际电报电话咨询委员会的缩写是      。",
       "options": [
         {
@@ -6099,11 +6376,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 279,
-      "images": []
+      "id": 278,
+      "images": [],
+      "origNum": 279
     },
     {
-      "num": 280,
+      "num": 279,
       "stem": "网络通讯中,实现信息传递,首先需要解决信息      工作。",
       "options": [
         {
@@ -6125,11 +6403,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 280,
-      "images": []
+      "id": 279,
+      "images": [],
+      "origNum": 280
     },
     {
-      "num": 281,
+      "num": 280,
       "stem": "基带传输系统是使用   进行传输的。",
       "options": [
         {
@@ -6151,11 +6430,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 281,
-      "images": []
+      "id": 280,
+      "images": [],
+      "origNum": 281
     },
     {
-      "num": 282,
+      "num": 281,
       "stem": "波特率等于        。",
       "options": [
         {
@@ -6177,11 +6457,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 282,
-      "images": []
+      "id": 281,
+      "images": [],
+      "origNum": 282
     },
     {
-      "num": 283,
+      "num": 282,
       "stem": "传送速率的单位“bps”代表      。",
       "options": [
         {
@@ -6203,11 +6484,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 283,
-      "images": []
+      "id": 282,
+      "images": [],
+      "origNum": 283
     },
     {
-      "num": 284,
+      "num": 283,
       "stem": "通过改变载波信号的相位值来表示数字信号 1、0 的方法叫做   。",
       "options": [
         {
@@ -6229,11 +6511,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 284,
-      "images": []
+      "id": 283,
+      "images": [],
+      "origNum": 284
     },
     {
-      "num": 285,
+      "num": 284,
       "stem": "通过改变载波信号的振幅值来表示数字信号 1、0 的方法叫做   。",
       "options": [
         {
@@ -6255,11 +6538,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 285,
-      "images": []
+      "id": 284,
+      "images": [],
+      "origNum": 285
     },
     {
-      "num": 286,
+      "num": 285,
       "stem": "下列关于调制和编码的说法正确的是        。",
       "options": [
         {
@@ -6281,11 +6565,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 286,
-      "images": []
+      "id": 285,
+      "images": [],
+      "origNum": 286
     },
     {
-      "num": 287,
+      "num": 286,
       "stem": "允许数据在两个方向上传输,但某一时刻只允许数据在一个方向上传输,这种方式称为   。",
       "options": [
         {
@@ -6307,11 +6592,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 287,
-      "images": []
+      "id": 286,
+      "images": [],
+      "origNum": 287
     },
     {
-      "num": 288,
+      "num": 287,
       "stem": "在同一时刻同一信道上,通信双方可以同时双向传输数据的通信方式是   。",
       "options": [
         {
@@ -6333,11 +6619,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 288,
-      "images": []
+      "id": 287,
+      "images": [],
+      "origNum": 288
     },
     {
-      "num": 289,
+      "num": 288,
       "stem": "网络协议主要要素为   。",
       "options": [
         {
@@ -6359,11 +6646,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 289,
-      "images": []
+      "id": 288,
+      "images": [],
+      "origNum": 289
     },
     {
-      "num": 290,
+      "num": 289,
       "stem": "多台计算机两两相连组成一闭合的环路,数据沿环路传送。环上的一台计算机既能发送信息(信源),又能接收信息(信宿),同时还能接收再转发信息。为了提高环的可靠性,可以采用双环结构,这被称为_____网络。",
       "options": [
         {
@@ -6385,13 +6673,14 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 290,
+      "id": 289,
       "images": [
         "images/q290_243.jpeg"
-      ]
+      ],
+      "origNum": 290
     },
     {
-      "num": 291,
+      "num": 290,
       "stem": "如图中环型网络示意,一台计算机 A 若要给计算机 D 传输信息,则其传输过程描述正确的是_____。",
       "options": [
         {
@@ -6413,13 +6702,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 291,
+      "id": 290,
       "images": [
         "images/q291_243.jpeg"
-      ]
+      ],
+      "origNum": 291
     },
     {
-      "num": 292,
+      "num": 291,
       "stem": "网络的节点有主从之分,各从节点之间不能直接通信,必须经主节点(或称中心节点)转接。因此,网络中的所有传输的信息都流经中心节点,中心节点的可靠性基本上决定了整个网络的可靠性。这被称为_____网络。",
       "options": [
         {
@@ -6441,13 +6731,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 292,
+      "id": 291,
       "images": [
         "images/q292_247.jpeg"
-      ]
+      ],
+      "origNum": 292
     },
     {
-      "num": 293,
+      "num": 292,
       "stem": "如图中星型网络示意,一台计算机 E 若要给计算机 D 传输信息,则其传输过程描述正确的是_____。",
       "options": [
         {
@@ -6469,13 +6760,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 293,
+      "id": 292,
       "images": [
         "images/q293_247.jpeg"
-      ]
+      ],
+      "origNum": 293
     },
     {
-      "num": 294,
+      "num": 293,
       "stem": "多台计算机以同等地位连接到一标准的通信线路上组成网络,一台计算机既可以是信源,也可以是信宿;既可以发送信息,又可以接收信息,还可以接收再发送信息。这被称为_____网络。",
       "options": [
         {
@@ -6497,11 +6789,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 294,
-      "images": []
+      "id": 293,
+      "images": [],
+      "origNum": 294
     },
     {
-      "num": 295,
+      "num": 294,
       "stem": "图中示意了“不同大小的信息如何高效率地利用信道传输”问题的一种解决方案,该方案包括了一些基本的过程,下列说法正确的是_____。",
       "options": [
         {
@@ -6523,13 +6816,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 295,
+      "id": 294,
       "images": [
         "images/q295_251.jpeg"
-      ]
+      ],
+      "origNum": 295
     },
     {
-      "num": 296,
+      "num": 295,
       "stem": "如图所示,信息 iall 被分成等长的信息段 ik(k=1,…,n),对每个信息段再重新封装(增加诸如地址、标识、次序等信息),形成新的信息包 Pk(k=1,…,n)。关于信息 iall 的传输,下列说法不正确的是_____。",
       "options": [
         {
@@ -6551,13 +6845,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 296,
+      "id": 295,
       "images": [
         "images/q295_251.jpeg"
-      ]
+      ],
+      "origNum": 296
     },
     {
-      "num": 297,
+      "num": 296,
       "stem": "关于实施分组信息交换技术,需要解决什么问题,下列说法正确的是_____。",
       "options": [
         {
@@ -6579,11 +6874,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 297,
-      "images": []
+      "id": 296,
+      "images": [],
+      "origNum": 297
     },
     {
-      "num": 298,
+      "num": 297,
       "stem": "将用户发来的整个信息切成若干长度一定的数据块,然后以存储转发方式在网上传输的数据交换技术是_____",
       "options": [
         {
@@ -6605,11 +6901,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 298,
-      "images": []
+      "id": 297,
+      "images": [],
+      "origNum": 298
     },
     {
-      "num": 299,
+      "num": 298,
       "stem": "计算机 A 与计算机 B 之间的网络连接的传输速率是 1kbps,计算机 A 要传输一个大小为 4000 字节的文件,每个分组的大小为 100 个字节,其中 20 个字节为分组头部信息(存储发送地址等),假定发送两个分组之间不需要等待,那么,计算机 A 需要_______将该文件全部发送出去。",
       "options": [
         {
@@ -6631,11 +6928,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 299,
-      "images": []
+      "id": 298,
+      "images": [],
+      "origNum": 299
     },
     {
-      "num": 300,
+      "num": 299,
       "stem": "计算机 A 与计算机 B 之间的网络连接的传输速率是 1kbps,计算机 A 要传输一个大小为 4000 字节的文件,每个分组的大小为 100 个字节,其中 20 个字节为分组头部信息(存储发送地址等),假定计算机 A 发送每个分组前需要 0.2 秒对其进行封装等准备工作,那么,计算机 A 需要_______将该文件全部发送出去。",
       "options": [
         {
@@ -6657,11 +6955,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 300,
-      "images": []
+      "id": 299,
+      "images": [],
+      "origNum": 300
     },
     {
-      "num": 301,
+      "num": 300,
       "stem": "在计算机网络中,为了使计算机或终端之间能够正确传送信息,所有的编解码器(包括硬件形式的和软件形式的)都必须按照_____来相互通信。",
       "options": [
         {
@@ -6683,11 +6982,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 301,
-      "images": []
+      "id": 300,
+      "images": [],
+      "origNum": 301
     },
     {
-      "num": 302,
+      "num": 301,
       "stem": "物理层的作用是_____。",
       "options": [
         {
@@ -6709,11 +7009,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 302,
-      "images": []
+      "id": 301,
+      "images": [],
+      "origNum": 302
     },
     {
-      "num": 303,
+      "num": 302,
       "stem": "数据链路层的作用是_____。",
       "options": [
         {
@@ -6735,11 +7036,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 303,
-      "images": []
+      "id": 302,
+      "images": [],
+      "origNum": 303
     },
     {
-      "num": 304,
+      "num": 303,
       "stem": "网络层的作用是_____。",
       "options": [
         {
@@ -6761,11 +7063,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 304,
-      "images": []
+      "id": 303,
+      "images": [],
+      "origNum": 304
     },
     {
-      "num": 305,
+      "num": 304,
       "stem": "传输层的作用是_____。",
       "options": [
         {
@@ -6787,11 +7090,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 305,
-      "images": []
+      "id": 304,
+      "images": [],
+      "origNum": 305
     },
     {
-      "num": 306,
+      "num": 305,
       "stem": "关于局域网和广域网,下列说法正确的是_____。",
       "options": [
         {
@@ -6813,11 +7117,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 306,
-      "images": []
+      "id": 305,
+      "images": [],
+      "origNum": 306
     },
     {
-      "num": 307,
+      "num": 306,
       "stem": "现实生活中,我们经常说的 2G 网络,3G 网络,乃至 4G 网络属于以下____网络?",
       "options": [
         {
@@ -6839,11 +7144,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 307,
-      "images": []
+      "id": 306,
+      "images": [],
+      "origNum": 307
     },
     {
-      "num": 308,
+      "num": 307,
       "stem": "现实生活中,我们经常说的 Wifi,蓝牙 BlueTooth,等属于以下____网络。",
       "options": [
         {
@@ -6865,11 +7171,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 308,
-      "images": []
+      "id": 307,
+      "images": [],
+      "origNum": 308
     },
     {
-      "num": 309,
+      "num": 308,
       "stem": "以下不同类型网络中,不属于 LAN 的是_______。",
       "options": [
         {
@@ -6891,11 +7198,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 309,
-      "images": []
+      "id": 308,
+      "images": [],
+      "origNum": 309
     },
     {
-      "num": 310,
+      "num": 309,
       "stem": "以下不同类型网络中,不属于 WAN 的是_______。",
       "options": [
         {
@@ -6917,11 +7225,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 310,
-      "images": []
+      "id": 309,
+      "images": [],
+      "origNum": 310
     },
     {
-      "num": 311,
+      "num": 310,
       "stem": "关于因特网,下列说法正确的是_____。",
       "options": [
         {
@@ -6943,11 +7252,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 311,
-      "images": []
+      "id": 310,
+      "images": [],
+      "origNum": 311
     },
     {
-      "num": 312,
+      "num": 311,
       "stem": "局域网是将小区域范围内的计算机及各种通信设备连接在一起的通信网络。下列关于局域网特性的描述中正确的是        。",
       "options": [
         {
@@ -6969,11 +7279,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 312,
-      "images": []
+      "id": 311,
+      "images": [],
+      "origNum": 312
     },
     {
-      "num": 313,
+      "num": 312,
       "stem": "如果要将一个建筑物中的几个办公室进行连网,通常采用的方式是_______。",
       "options": [
         {
@@ -6995,11 +7306,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 313,
-      "images": []
+      "id": 312,
+      "images": [],
+      "origNum": 313
     },
     {
-      "num": 314,
+      "num": 313,
       "stem": "下列哪种说法是错误的_______。",
       "options": [
         {
@@ -7021,11 +7333,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 314,
-      "images": []
+      "id": 313,
+      "images": [],
+      "origNum": 314
     },
     {
-      "num": 315,
+      "num": 314,
       "stem": "局域网与广域网、广域网与广域网互联时,采用的网络设备是_______。",
       "options": [
         {
@@ -7047,11 +7360,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 315,
-      "images": []
+      "id": 314,
+      "images": [],
+      "origNum": 315
     },
     {
-      "num": 316,
+      "num": 315,
       "stem": "IPv4 地址采用分段地址方式,长度为 4 个字节,每个字节对应一个_______进制数。",
       "options": [
         {
@@ -7073,11 +7387,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 316,
-      "images": []
+      "id": 315,
+      "images": [],
+      "origNum": 316
     },
     {
-      "num": 317,
+      "num": 316,
       "stem": "下面属于 A 类 IP 地址的是_______。",
       "options": [
         {
@@ -7099,11 +7414,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 317,
-      "images": []
+      "id": 316,
+      "images": [],
+      "origNum": 317
     },
     {
-      "num": 318,
+      "num": 317,
       "stem": "在 Internet 中,IPv6 的 IP 地址由_______位二进制数组成。",
       "options": [
         {
@@ -7125,11 +7441,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 318,
-      "images": []
+      "id": 317,
+      "images": [],
+      "origNum": 318
     },
     {
-      "num": 319,
+      "num": 318,
       "stem": "在 TCP/IP 层次模型中,IP 层相当于 OSI/RM 中的_______。",
       "options": [
         {
@@ -7151,11 +7468,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 319,
-      "images": []
+      "id": 318,
+      "images": [],
+      "origNum": 319
     },
     {
-      "num": 320,
+      "num": 319,
       "stem": "TCP/IP 体系结构中的 TCP 和 IP 所提供的服务分别为_______。",
       "options": [
         {
@@ -7177,11 +7495,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 320,
-      "images": []
+      "id": 319,
+      "images": [],
+      "origNum": 320
     },
     {
-      "num": 321,
+      "num": 320,
       "stem": "下列关于 DNS 域名服务协议的说法中,正确的是_______。",
       "options": [
         {
@@ -7203,11 +7522,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 321,
-      "images": []
+      "id": 320,
+      "images": [],
+      "origNum": 321
     },
     {
-      "num": 322,
+      "num": 321,
       "stem": "广域网一般采用_______拓扑结构,该结构的系统可靠性高,但是结构复杂。",
       "options": [
         {
@@ -7229,11 +7549,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 322,
-      "images": []
+      "id": 321,
+      "images": [],
+      "origNum": 322
     },
     {
-      "num": 323,
+      "num": 322,
       "stem": "下列关于路由器的论述,不正确的是_______。",
       "options": [
         {
@@ -7255,11 +7576,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 323,
-      "images": []
+      "id": 322,
+      "images": [],
+      "origNum": 323
     },
     {
-      "num": 324,
+      "num": 323,
       "stem": "在网络中,可以连接不同的传输速率、还能选出网络两节点间的最近、最快传输路径的硬件是____。",
       "options": [
         {
@@ -7281,11 +7603,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 324,
-      "images": []
+      "id": 323,
+      "images": [],
+      "origNum": 324
     },
     {
-      "num": 325,
+      "num": 324,
       "stem": "不同网络能够互联所依靠的核心专用设备是_______。",
       "options": [
         {
@@ -7307,11 +7630,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 325,
-      "images": []
+      "id": 324,
+      "images": [],
+      "origNum": 325
     },
     {
-      "num": 326,
+      "num": 325,
       "stem": "接入因特网的方式多种多样,一般都是通过提供因特网接入服务的____接入因特网。",
       "options": [
         {
@@ -7333,11 +7657,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 326,
-      "images": []
+      "id": 325,
+      "images": [],
+      "origNum": 326
     },
     {
-      "num": 327,
+      "num": 326,
       "stem": "DNS 协议主要用于实现下列_______网络服务功能。",
       "options": [
         {
@@ -7359,11 +7684,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 327,
-      "images": []
+      "id": 326,
+      "images": [],
+      "origNum": 327
     },
     {
-      "num": 328,
+      "num": 327,
       "stem": "关于“电子邮件”可以实现的功能,下列说法准确的是_____。",
       "options": [
         {
@@ -7385,11 +7711,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 328,
-      "images": []
+      "id": 327,
+      "images": [],
+      "origNum": 328
     },
     {
-      "num": 329,
+      "num": 328,
       "stem": "当希望获取某方面信息,而又不知道其确切的信息来源(网址)时,可以使用“搜索引擎”。关于 “搜索引擎”,下列说法正确的是_____。",
       "options": [
         {
@@ -7411,11 +7738,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 329,
-      "images": []
+      "id": 328,
+      "images": [],
+      "origNum": 329
     },
     {
-      "num": 330,
+      "num": 329,
       "stem": "关于“搜索引擎”,下列说法正确的是_____。",
       "options": [
         {
@@ -7437,11 +7765,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 330,
-      "images": []
+      "id": 329,
+      "images": [],
+      "origNum": 330
     },
     {
-      "num": 331,
+      "num": 330,
       "stem": "下列关于通信中的信源和信宿,说法正确的是_____。",
       "options": [
         {
@@ -7463,11 +7792,12 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 331,
-      "images": []
+      "id": 330,
+      "images": [],
+      "origNum": 331
     },
     {
-      "num": 332,
+      "num": 331,
       "stem": "下列属于数据线路通信方式的有   。",
       "options": [
         {
@@ -7489,11 +7819,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 332,
-      "images": []
+      "id": 331,
+      "images": [],
+      "origNum": 332
     },
     {
-      "num": 333,
+      "num": 332,
       "stem": "有关不同拓扑结构的网络及其特点,下列说法正确的是_____。",
       "options": [
         {
@@ -7515,11 +7846,12 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 333,
-      "images": []
+      "id": 332,
+      "images": [],
+      "origNum": 333
     },
     {
-      "num": 334,
+      "num": 333,
       "stem": "关于网络协议,下列说法正确的是_____。",
       "options": [
         {
@@ -7541,11 +7873,12 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 334,
-      "images": []
+      "id": 333,
+      "images": [],
+      "origNum": 334
     },
     {
-      "num": 335,
+      "num": 334,
       "stem": "关于网络协议的分层,下列说法正确的是_____。",
       "options": [
         {
@@ -7567,11 +7900,12 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 335,
-      "images": []
+      "id": 334,
+      "images": [],
+      "origNum": 335
     },
     {
-      "num": 336,
+      "num": 335,
       "stem": "局域网、广域网、互联网和因特网是一种网络分类方法。下列说法正确的是_____。",
       "options": [
         {
@@ -7593,119 +7927,132 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 336,
-      "images": []
+      "id": 335,
+      "images": [],
+      "origNum": 336
     },
     {
-      "num": 337,
+      "num": 336,
       "stem": "WWW.NIT.EDU.CN 的第一级域名是 WWW。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 337,
-      "images": []
+      "id": 336,
+      "images": [],
+      "origNum": 337
     },
     {
-      "num": 338,
+      "num": 337,
       "stem": "计算机连入局域网的基本网络设备是网络适配器(网卡)。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 338,
-      "images": []
+      "id": 337,
+      "images": [],
+      "origNum": 338
     },
     {
-      "num": 339,
+      "num": 338,
       "stem": "使用电子邮件时发件人必须知道收件人的 E-MAIL 地址和姓名。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 339,
-      "images": []
+      "id": 338,
+      "images": [],
+      "origNum": 339
     },
     {
-      "num": 340,
+      "num": 339,
       "stem": "实现计算机网络需要硬件和软件,其中,负责管理整个网络各种资源、协调各种操作的软件叫做网络操作系统。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 340,
-      "images": []
+      "id": 339,
+      "images": [],
+      "origNum": 340
     },
     {
-      "num": 341,
+      "num": 340,
       "stem": "个人或企业不能直接接入 Internet,只能通过 ICP 来接入 Internet。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 341,
-      "images": []
+      "id": 340,
+      "images": [],
+      "origNum": 341
     },
     {
-      "num": 342,
+      "num": 341,
       "stem": "IP 协议规定:IP 地址由 32 位十进制数字组成。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 342,
-      "images": []
+      "id": 341,
+      "images": [],
+      "origNum": 342
     },
     {
-      "num": 343,
+      "num": 342,
       "stem": "http 是一种高级程序设计语言。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 343,
-      "images": []
+      "id": 342,
+      "images": [],
+      "origNum": 343
     },
     {
-      "num": 344,
+      "num": 343,
       "stem": "双绞线是目前带宽最宽、信号传输衰减最小、抗干扰能力最强的一类传输介质。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 344,
-      "images": []
+      "id": 343,
+      "images": [],
+      "origNum": 344
     },
     {
-      "num": 345,
+      "num": 344,
       "stem": "计算机网络的目标是实现信息传输。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 345,
-      "images": []
+      "id": 344,
+      "images": [],
+      "origNum": 345
     },
     {
-      "num": 346,
+      "num": 345,
       "stem": "网络防火墙主要用于防止网络中的计算机病毒。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 346,
-      "images": []
+      "id": 345,
+      "images": [],
+      "origNum": 346
     },
     {
-      "num": 347,
+      "num": 346,
       "stem": "TCP/IP 是参照 ISO/OSI 制定的协议标准。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 347,
-      "images": []
+      "id": 346,
+      "images": [],
+      "origNum": 347
     },
     {
-      "num": 348,
+      "num": 347,
       "stem": "对视频点播,最好使用无质量保证的 UDP 协议。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 348,
-      "images": []
+      "id": 347,
+      "images": [],
+      "origNum": 348
     },
     {
-      "num": 349,
+      "num": 348,
       "stem": "关于“内排序”算法和“外排序”算法,下列说法不正确的是_____。",
       "options": [
         {
@@ -7727,11 +8074,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 349,
-      "images": []
+      "id": 348,
+      "images": [],
+      "origNum": 349
     },
     {
-      "num": 350,
+      "num": 349,
       "stem": "对 n 个不同的数据进行冒泡排序,在数据无序的情况下比较的次数为_____。",
       "options": [
         {
@@ -7753,11 +8101,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 350,
-      "images": []
+      "id": 349,
+      "images": [],
+      "origNum": 350
     },
     {
-      "num": 351,
+      "num": 350,
       "stem": "冒泡法排序一次交换只改变一对数的逆序关系,而选择法排序一次交换可以改变多个数的逆序关系,因此下列说法正确的是_____。",
       "options": [
         {
@@ -7779,11 +8128,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 351,
-      "images": []
+      "id": 350,
+      "images": [],
+      "origNum": 351
     },
     {
-      "num": 352,
+      "num": 351,
       "stem": "关于顺序查找算法和折半查找算法,下列说法正确的是_____。",
       "options": [
         {
@@ -7805,11 +8155,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 352,
-      "images": []
+      "id": 351,
+      "images": [],
+      "origNum": 352
     },
     {
-      "num": 353,
+      "num": 352,
       "stem": "关于顺序查找算法和折半查找算法的复杂性,下列说法正确的是_____。",
       "options": [
         {
@@ -7831,11 +8182,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 353,
-      "images": []
+      "id": 352,
+      "images": [],
+      "origNum": 353
     },
     {
-      "num": 354,
+      "num": 353,
       "stem": "关于“非结构化数据(文档)的查找与搜索”问题,若要在 n 个全文文档中(n 可能很大,每份文档词汇量也很大)查找有无某个关键词的文档,为提高检索效率,最好的做法是_____。",
       "options": [
         {
@@ -7857,11 +8209,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 354,
-      "images": []
+      "id": 353,
+      "images": [],
+      "origNum": 354
     },
     {
-      "num": 355,
+      "num": 354,
       "stem": "关于“非结构化数据(文档)的查找与搜索”问题,“自动获取文档关键词”的方法,下列叙述中最好的是_____。",
       "options": [
         {
@@ -7883,11 +8236,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 355,
-      "images": []
+      "id": 354,
+      "images": [],
+      "origNum": 355
     },
     {
-      "num": 356,
+      "num": 355,
       "stem": "按照 PageRank 的思想,一个网页的重要度被定义为_____。",
       "options": [
         {
@@ -7909,11 +8263,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 356,
-      "images": []
+      "id": 355,
+      "images": [],
+      "origNum": 356
     },
     {
-      "num": 357,
+      "num": 356,
       "stem": "按照 PageRank 的思想,一个网页链接的权值被定义为_____。",
       "options": [
         {
@@ -7935,12 +8290,13 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 357,
-      "images": []
+      "id": 356,
+      "images": [],
+      "origNum": 357
     },
     {
-      "num": 358,
-      "stem": "【多选题】关于冒泡法排序算法和选择法排序算法,下列说法错误的是_____。",
+      "num": 357,
+      "stem": "关于冒泡法排序算法和选择法排序算法,下列说法错误的是_____。",
       "options": [
         {
           "key": "A",
@@ -7961,12 +8317,13 @@
       ],
       "answer": "ACD",
       "type": "multi",
-      "id": 358,
-      "images": []
+      "id": 357,
+      "images": [],
+      "origNum": 358
     },
     {
-      "num": 359,
-      "stem": "【多选题】关于内排序和外排序算法设计的关键点,下列说法正确的是_____。",
+      "num": 358,
+      "stem": "关于内排序和外排序算法设计的关键点,下列说法正确的是_____。",
       "options": [
         {
           "key": "A",
@@ -7987,12 +8344,13 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 359,
-      "images": []
+      "id": 358,
+      "images": [],
+      "origNum": 359
     },
     {
-      "num": 360,
-      "stem": "【多选题】对于一组无序数据的集合,使用顺序查找算法和折半查找算法进行查找,下列说法错误的是_____。",
+      "num": 359,
+      "stem": "对于一组无序数据的集合,使用顺序查找算法和折半查找算法进行查找,下列说法错误的是_____。",
       "options": [
         {
           "key": "A",
@@ -8013,12 +8371,13 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 360,
-      "images": []
+      "id": 359,
+      "images": [],
+      "origNum": 360
     },
     {
-      "num": 361,
-      "stem": "【多选题】关于“非结构化数据或文档的查找与搜索”问题,对 n 个文档,首先建立一个含“关键词”、“文档编号”和“出现次数”的索引表,并按关键词进行字母序的排序,关键词相同再按出现次数降序排序;用给定的关键词来查找索引表。查找成功输出相对应的文档编号;否则输出“没有含该关键词的文档”。问上述步骤涉及到几类算法,说法正确的是_____。",
+      "num": 360,
+      "stem": "关于“非结构化数据或文档的查找与搜索”问题,对 n 个文档,首先建立一个含“关键词”、“文档编号”和“出现次数”的索引表,并按关键词进行字母序的排序,关键词相同再按出现次数降序排序;用给定的关键词来查找索引表。查找成功输出相对应的文档编号;否则输出“没有含该关键词的文档”。问上述步骤涉及到几类算法,说法正确的是_____。",
       "options": [
         {
           "key": "A",
@@ -8039,12 +8398,13 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 361,
-      "images": []
+      "id": 360,
+      "images": [],
+      "origNum": 361
     },
     {
-      "num": 362,
-      "stem": "【多选题】关于 PageRank 计算网页重要度的基本思想,下列说法正确的是_____。",
+      "num": 361,
+      "stem": "关于 PageRank 计算网页重要度的基本思想,下列说法正确的是_____。",
       "options": [
         {
           "key": "A",
@@ -8065,12 +8425,13 @@
       ],
       "answer": "ACD",
       "type": "multi",
-      "id": 362,
-      "images": []
+      "id": 361,
+      "images": [],
+      "origNum": 362
     },
     {
-      "num": 363,
-      "stem": "【多选题】按照 PageRank 的思想,关于一个网页的重要度下列说法错误的是_____。",
+      "num": 362,
+      "stem": "按照 PageRank 的思想,关于一个网页的重要度下列说法错误的是_____。",
       "options": [
         {
           "key": "A",
@@ -8091,110 +8452,122 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 363,
-      "images": []
+      "id": 362,
+      "images": [],
+      "origNum": 363
     },
     {
-      "num": 364,
+      "num": 363,
       "stem": "假定数据表有 n 条记录,则顺序查找平均要查找(n+1)/2 条记录。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 364,
-      "images": []
+      "id": 363,
+      "images": [],
+      "origNum": 364
     },
     {
-      "num": 365,
+      "num": 364,
       "stem": "假定数据表有 n 条记录,则折半查找的时间复杂度为 O(log2n)。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 365,
-      "images": []
+      "id": 364,
+      "images": [],
+      "origNum": 365
     },
     {
-      "num": 366,
+      "num": 365,
       "stem": "采用折半查找算法的前提条件首先是要按关键字排成升序。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 366,
-      "images": []
+      "id": 365,
+      "images": [],
+      "origNum": 366
     },
     {
-      "num": 367,
+      "num": 366,
       "stem": "能用内排序实现排序的数据集,也一定能用外排序实现排序。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 367,
-      "images": []
+      "id": 366,
+      "images": [],
+      "origNum": 367
     },
     {
-      "num": 368,
+      "num": 367,
       "stem": "非结构化数据或文档的查找与搜索时要建立倒排索引文件。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 368,
-      "images": []
+      "id": 367,
+      "images": [],
+      "origNum": 368
     },
     {
-      "num": 369,
+      "num": 368,
       "stem": "冒泡排序算法和选择排序算法最先排序好的都是后面的元素。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 369,
-      "images": []
+      "id": 368,
+      "images": [],
+      "origNum": 369
     },
     {
-      "num": 370,
+      "num": 369,
       "stem": "对于同一个数据表排序,冒泡排序算法比选择排序算法数据交换的次数多。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 370,
-      "images": []
+      "id": 369,
+      "images": [],
+      "origNum": 370
     },
     {
-      "num": 371,
+      "num": 370,
       "stem": "用选择排序算法对数据表进行升序排序,每一轮选择是找出最小数,然后交换到尚未排序好的第一个数的位置上。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 371,
-      "images": []
+      "id": 370,
+      "images": [],
+      "origNum": 371
     },
     {
-      "num": 372,
+      "num": 371,
       "stem": "外排序主要考虑的问题是磁盘读写的次数。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 372,
-      "images": []
+      "id": 371,
+      "images": [],
+      "origNum": 372
     },
     {
-      "num": 373,
+      "num": 372,
       "stem": "PageRank 是基于“从许多优质的网页链接过来的网页,必定还是优质网页”这一基本想法来判定所有网页重要性的,也是 PageRank 网页排序算法的精髓。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 373,
-      "images": []
+      "id": 372,
+      "images": [],
+      "origNum": 373
     },
     {
-      "num": 374,
+      "num": 373,
       "stem": "一个链接的贡献度是该网页的重要度除以它的反向链接数。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 374,
-      "images": []
+      "id": 373,
+      "images": [],
+      "origNum": 374
     },
     {
-      "num": 375,
+      "num": 374,
       "stem": "下列说法正确的是_____。",
       "options": [
         {
@@ -8216,11 +8589,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 375,
-      "images": []
+      "id": 374,
+      "images": [],
+      "origNum": 375
     },
     {
-      "num": 376,
+      "num": 375,
       "stem": "P 类问题是多项式问题(Polynomial Problem),NP 类问题是_____。",
       "options": [
         {
@@ -8242,11 +8616,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 376,
-      "images": []
+      "id": 375,
+      "images": [],
+      "origNum": 376
     },
     {
-      "num": 377,
+      "num": 376,
       "stem": "若 L 是一个 NP 完全问题,L 经过多项式时间变换后得到问题 l,则 l 是_____。",
       "options": [
         {
@@ -8268,11 +8643,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 377,
-      "images": []
+      "id": 376,
+      "images": [],
+      "origNum": 377
     },
     {
-      "num": 378,
+      "num": 377,
       "stem": "TSP 是一个 NP 完全问题,下列说法不正确的是_____。",
       "options": [
         {
@@ -8294,11 +8670,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 378,
-      "images": []
+      "id": 377,
+      "images": [],
+      "origNum": 378
     },
     {
-      "num": 379,
+      "num": 378,
       "stem": "类比计算类问题求解,下列说法不正确的是_____。",
       "options": [
         {
@@ -8320,11 +8697,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 379,
-      "images": []
+      "id": 378,
+      "images": [],
+      "origNum": 379
     },
     {
-      "num": 380,
+      "num": 379,
       "stem": "关于遗传算法的求解过程,下列说法不正确的是_____。",
       "options": [
         {
@@ -8346,11 +8724,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 380,
-      "images": []
+      "id": 379,
+      "images": [],
+      "origNum": 380
     },
     {
-      "num": 381,
+      "num": 380,
       "stem": "设一个问题的解的形式为 x,下列说法不正确的是_____。",
       "options": [
         {
@@ -8372,11 +8751,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 381,
-      "images": []
+      "id": 380,
+      "images": [],
+      "origNum": 381
     },
     {
-      "num": 382,
+      "num": 381,
       "stem": "关于遗传算法:假设有函数 f(x)=x^2,求使其获得最大值的整数解。随机生成四个初始解,并表示成二进制数: s1= 13 (01101),s2= 24 (11000) ,s3=8 (01000),s4= 19 (10011)。下列说法不正确的是_____。",
       "options": [
         {
@@ -8398,11 +8778,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 382,
-      "images": []
+      "id": 381,
+      "images": [],
+      "origNum": 382
     },
     {
-      "num": 383,
+      "num": 382,
       "stem": "假定进行“优胜劣汰”的选择之后,四个个体: s1= 13 (01101),s2= 24(11000),s3= 8 (01000),s4= 19 (10011)中 s3 的适应度太低遭淘汰。分别在s1,s2 第二位和 s2,s4 第三位进行断开交叉,交叉后得到四个新的个体中错误的是_____。s1: 01 101 s2: 110 00s2: 11 000 s4: 100 11",
       "options": [
         {
@@ -8424,11 +8805,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 383,
-      "images": []
+      "id": 382,
+      "images": [],
+      "origNum": 383
     },
     {
-      "num": 384,
+      "num": 383,
       "stem": "下列说法正确的是_____。",
       "options": [
         {
@@ -8450,11 +8832,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 384,
-      "images": []
+      "id": 383,
+      "images": [],
+      "origNum": 384
     },
     {
-      "num": 385,
+      "num": 384,
       "stem": "关于 NP 类问题求解,下列说法不正确的是_____。",
       "options": [
         {
@@ -8476,11 +8859,12 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 385,
-      "images": []
+      "id": 384,
+      "images": [],
+      "origNum": 385
     },
     {
-      "num": 386,
+      "num": 385,
       "stem": "TSP 是一个 NP 完全问题,下列说法正确的是_____。",
       "options": [
         {
@@ -8502,11 +8886,12 @@
       ],
       "answer": "AB",
       "type": "multi",
-      "id": 386,
-      "images": []
+      "id": 385,
+      "images": [],
+      "origNum": 386
     },
     {
-      "num": 387,
+      "num": 386,
       "stem": "下列说法正确的是_____。",
       "options": [
         {
@@ -8528,11 +8913,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 387,
-      "images": []
+      "id": 386,
+      "images": [],
+      "origNum": 387
     },
     {
-      "num": 388,
+      "num": 387,
       "stem": "关于遗传算法的基本求解过程,下列说法正确的是_____。",
       "options": [
         {
@@ -8554,11 +8940,12 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 388,
-      "images": []
+      "id": 387,
+      "images": [],
+      "origNum": 388
     },
     {
-      "num": 389,
+      "num": 388,
       "stem": "关于遗传算法的求解,下列说法正确的是_____。",
       "options": [
         {
@@ -8580,11 +8967,12 @@
       ],
       "answer": "AC",
       "type": "multi",
-      "id": 389,
-      "images": []
+      "id": 388,
+      "images": [],
+      "origNum": 389
     },
     {
-      "num": 390,
+      "num": 389,
       "stem": "遗传算法是迭代计算求解的方法。如何终止遗传算法,下列说法正确的是_____。",
       "options": [
         {
@@ -8606,83 +8994,92 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 390,
-      "images": []
+      "id": 389,
+      "images": [],
+      "origNum": 390
     },
     {
-      "num": 391,
+      "num": 390,
       "stem": "可计算问题是指在多项式时间内能够求解的问题。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 391,
-      "images": []
+      "id": 390,
+      "images": [],
+      "origNum": 391
     },
     {
-      "num": 392,
+      "num": 391,
       "stem": "不可计算问题是指计算机完全不能求解的问题。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 392,
-      "images": []
+      "id": 391,
+      "images": [],
+      "origNum": 392
     },
     {
-      "num": 393,
+      "num": 392,
       "stem": "计算复杂性是指时间复杂性。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 393,
-      "images": []
+      "id": 392,
+      "images": [],
+      "origNum": 393
     },
     {
-      "num": 394,
+      "num": 393,
       "stem": "问题的计算复杂性与算法无关。( )",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 394,
-      "images": []
+      "id": 393,
+      "images": [],
+      "origNum": 394
     },
     {
-      "num": 395,
+      "num": 394,
       "stem": "遗传算法主要针对 NP 类和 NPC 类问题的。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 395,
-      "images": []
+      "id": 394,
+      "images": [],
+      "origNum": 395
     },
     {
-      "num": 396,
+      "num": 395,
       "stem": "基因是染色体的片段。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 396,
-      "images": []
+      "id": 395,
+      "images": [],
+      "origNum": 396
     },
     {
-      "num": 397,
+      "num": 396,
       "stem": "遗传算法设计的关键是:染色体的设计、原始种群的确定、遗传规则的制定、适应度的计算、优胜劣汰算法,终止的条件。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 397,
-      "images": []
+      "id": 396,
+      "images": [],
+      "origNum": 397
     },
     {
-      "num": 398,
+      "num": 397,
       "stem": "遗传算法的适应度是可能解接近最优解的一个度量。( )",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 398,
-      "images": []
+      "id": 397,
+      "images": [],
+      "origNum": 398
     },
     {
-      "num": 399,
+      "num": 398,
       "stem": "下列哪一项不是大数据提供的用户交互模式_____。",
       "options": [
         {
@@ -8704,11 +9101,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 399,
-      "images": []
+      "id": 398,
+      "images": [],
+      "origNum": 399
     },
     {
-      "num": 400,
+      "num": 399,
       "stem": "大数据不是要教机器像人一样思考。相反,它是_____。",
       "options": [
         {
@@ -8730,11 +9128,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 400,
-      "images": []
+      "id": 399,
+      "images": [],
+      "origNum": 400
     },
     {
-      "num": 401,
+      "num": 400,
       "stem": "大数据是指不用随机分析法这样的捷径,而采用的方法是_____。",
       "options": [
         {
@@ -8756,11 +9155,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 401,
-      "images": []
+      "id": 400,
+      "images": [],
+      "origNum": 401
     },
     {
-      "num": 402,
+      "num": 401,
       "stem": "大数据的简单算法与小数据的复杂算法相比_____。",
       "options": [
         {
@@ -8782,11 +9182,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 402,
-      "images": []
+      "id": 401,
+      "images": [],
+      "origNum": 402
     },
     {
-      "num": 403,
+      "num": 402,
       "stem": "大数据时代,我们是要让数据自己“发声”,没必要知道为什么,只需要知道_____。",
       "options": [
         {
@@ -8808,11 +9209,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 403,
-      "images": []
+      "id": 402,
+      "images": [],
+      "origNum": 403
     },
     {
-      "num": 404,
+      "num": 403,
       "stem": "关于数据库,下列说法不正确的是_____。",
       "options": [
         {
@@ -8834,11 +9236,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 404,
-      "images": []
+      "id": 403,
+      "images": [],
+      "origNum": 404
     },
     {
-      "num": 405,
+      "num": 404,
       "stem": "管理数据库系统。有读者管理程序、图书借阅管理程序、图书编目管理程序等都是数据库应用程序,它们是通过_____访问图书数据库的。",
       "options": [
         {
@@ -8860,11 +9263,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 405,
-      "images": []
+      "id": 404,
+      "images": [],
+      "origNum": 405
     },
     {
-      "num": 406,
+      "num": 405,
       "stem": "数据库的基本特点是_____。",
       "options": [
         {
@@ -8886,11 +9290,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 406,
-      "images": []
+      "id": 405,
+      "images": [],
+      "origNum": 406
     },
     {
-      "num": 407,
+      "num": 406,
       "stem": "_____是存储在计算机内有结构的数据的集合。",
       "options": [
         {
@@ -8912,11 +9317,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 407,
-      "images": []
+      "id": 406,
+      "images": [],
+      "origNum": 407
     },
     {
-      "num": 408,
+      "num": 407,
       "stem": "数据库中存储的是_____。",
       "options": [
         {
@@ -8938,11 +9344,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 408,
-      "images": []
+      "id": 407,
+      "images": [],
+      "origNum": 408
     },
     {
-      "num": 409,
+      "num": 408,
       "stem": "数据库的特点之一是数据的共享,严格地讲,这里的数据共享是指_____。",
       "options": [
         {
@@ -8964,11 +9371,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 409,
-      "images": []
+      "id": 408,
+      "images": [],
+      "origNum": 409
     },
     {
-      "num": 410,
+      "num": 409,
       "stem": "数据库系统(DBS)的核心是_____。",
       "options": [
         {
@@ -8990,11 +9398,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 410,
-      "images": []
+      "id": 409,
+      "images": [],
+      "origNum": 410
     },
     {
-      "num": 411,
+      "num": 410,
       "stem": "数据库(DB)、数据库系统(DBS)和数据库管理系统(DBMS)三者之间的关系是_____。",
       "options": [
         {
@@ -9016,11 +9425,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 411,
-      "images": []
+      "id": 410,
+      "images": [],
+      "origNum": 411
     },
     {
-      "num": 412,
+      "num": 411,
       "stem": "数据库管理系统(DBMS)是_____。",
       "options": [
         {
@@ -9042,11 +9452,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 412,
-      "images": []
+      "id": 411,
+      "images": [],
+      "origNum": 412
     },
     {
-      "num": 413,
+      "num": 412,
       "stem": "数据库系统的特点是_____、数据独立、减少数据冗余、避免数据不一致和加强了数据保护。",
       "options": [
         {
@@ -9068,11 +9479,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 413,
-      "images": []
+      "id": 412,
+      "images": [],
+      "origNum": 413
     },
     {
-      "num": 414,
+      "num": 413,
       "stem": "层次型、网状型和关系型数据库划分原则是_____。",
       "options": [
         {
@@ -9094,11 +9506,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 414,
-      "images": []
+      "id": 413,
+      "images": [],
+      "origNum": 414
     },
     {
-      "num": 415,
+      "num": 414,
       "stem": "关系的通俗解释是_____。",
       "options": [
         {
@@ -9120,11 +9533,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 415,
-      "images": []
+      "id": 414,
+      "images": [],
+      "origNum": 415
     },
     {
-      "num": 416,
+      "num": 415,
       "stem": "表(Table)也称关系(Relation)。关于“表”的叙述,不正确的是_____。",
       "options": [
         {
@@ -9146,11 +9560,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 416,
-      "images": []
+      "id": 415,
+      "images": [],
+      "origNum": 416
     },
     {
-      "num": 417,
+      "num": 416,
       "stem": "列也称字段、属性或数据项。关于“列”的叙述,不正确的是_____。",
       "options": [
         {
@@ -9172,11 +9587,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 417,
-      "images": []
+      "id": 416,
+      "images": [],
+      "origNum": 417
     },
     {
-      "num": 418,
+      "num": 417,
       "stem": "关系可以通过给定表名和一组列名来定义,即定义其关系模式。关系模式还需要指定一个“码”属性,又称为“关键字”属性。在关系模式中,如何选择关键字属性,下列说法正确的是_____。",
       "options": [
         {
@@ -9198,11 +9614,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 418,
-      "images": []
+      "id": 417,
+      "images": [],
+      "origNum": 418
     },
     {
-      "num": 419,
+      "num": 418,
       "stem": "有学生关系 R(学号,姓名,性别,出生年月),关键字是“学号”;课程表C(课程号,课程名,学时数),关键字是“课程号”;学习成绩表 SC(学号,课程号,成绩),关键字是_____。",
       "options": [
         {
@@ -9224,11 +9641,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 419,
-      "images": []
+      "id": 418,
+      "images": [],
+      "origNum": 419
     },
     {
-      "num": 420,
+      "num": 419,
       "stem": "表达“从一个关系的所有行中提取出满足某些条件的行”的操作是_____。",
       "options": [
         {
@@ -9250,11 +9668,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 420,
-      "images": []
+      "id": 419,
+      "images": [],
+      "origNum": 420
     },
     {
-      "num": 421,
+      "num": 420,
       "stem": "有关系 R 和 S,R∩S 的运算等价于_____。",
       "options": [
         {
@@ -9276,11 +9695,12 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 421,
-      "images": []
+      "id": 420,
+      "images": [],
+      "origNum": 421
     },
     {
-      "num": 422,
+      "num": 421,
       "stem": "两个关系的模式(表头)相同,且它们的元组数目都大于零,则进行下列_____操作结果关系的元组数目可能为零。",
       "options": [
         {
@@ -9302,11 +9722,12 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 422,
-      "images": []
+      "id": 421,
+      "images": [],
+      "origNum": 422
     },
     {
-      "num": 423,
+      "num": 422,
       "stem": "有三个关系 R、S 和 T 如下,则由关系 R 和 S 得到关系 T 的操作是_____。",
       "options": [
         {
@@ -9328,13 +9749,14 @@
       ],
       "answer": "B",
       "type": "single",
-      "id": 423,
+      "id": 422,
       "images": [
         "images/q423_328.png"
-      ]
+      ],
+      "origNum": 423
     },
     {
-      "num": 424,
+      "num": 423,
       "stem": "有两个关系 R 和 T 如下,则由关系 R 得到关系 T 的操作是_____。",
       "options": [
         {
@@ -9356,13 +9778,14 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 424,
+      "id": 423,
       "images": [
         "images/q424_329.png"
-      ]
+      ],
+      "origNum": 424
     },
     {
-      "num": 425,
+      "num": 424,
       "stem": "假定关系 R 和关系 S 的“笛卡儿积”为 T,属性个数分别为 m、n 和 k,下列说法正确的是_____。",
       "options": [
         {
@@ -9384,11 +9807,12 @@
       ],
       "answer": "A",
       "type": "single",
-      "id": 425,
-      "images": []
+      "id": 424,
+      "images": [],
+      "origNum": 425
     },
     {
-      "num": 426,
+      "num": 425,
       "stem": "与大数据密切相关的技术是_____。",
       "options": [
         {
@@ -9410,11 +9834,12 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 426,
-      "images": []
+      "id": 425,
+      "images": [],
+      "origNum": 426
     },
     {
-      "num": 427,
+      "num": 426,
       "stem": "下列关系代数操作_____是“求总学时在 50 到 70 之间的课程” (   --表示同时, --表示或者)。",
       "options": [
         {
@@ -9436,13 +9861,14 @@
       ],
       "answer": "D",
       "type": "single",
-      "id": 427,
+      "id": 426,
       "images": [
         "images/q427_338.png"
-      ]
+      ],
+      "origNum": 427
     },
     {
-      "num": 428,
+      "num": 427,
       "stem": "设有关系 R(A，B，C)，与 SQL 语句“Select distinct A from  R Where B=17；”等价的关系代数表达式为_____。",
       "options": [
         {
@@ -9464,11 +9890,12 @@
       ],
       "answer": "C",
       "type": "single",
-      "id": 428,
-      "images": []
+      "id": 427,
+      "images": [],
+      "origNum": 428
     },
     {
-      "num": 429,
+      "num": 428,
       "stem": "大数据应用需衣托的新技术有_____。",
       "options": [
         {
@@ -9490,11 +9917,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 429,
-      "images": []
+      "id": 428,
+      "images": [],
+      "origNum": 429
     },
     {
-      "num": 430,
+      "num": 429,
       "stem": "关于为什么将大量的数据聚集成数据库,下列说法正确的是_____。",
       "options": [
         {
@@ -9516,11 +9944,12 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 430,
-      "images": []
+      "id": 429,
+      "images": [],
+      "origNum": 430
     },
     {
-      "num": 431,
+      "num": 430,
       "stem": "关于数据库管理系统,下列说法正确的是_____。",
       "options": [
         {
@@ -9542,11 +9971,12 @@
       ],
       "answer": "ACD",
       "type": "multi",
-      "id": 431,
-      "images": []
+      "id": 430,
+      "images": [],
+      "origNum": 431
     },
     {
-      "num": 432,
+      "num": 431,
       "stem": "从用户角度看数据库管理系统的基本功能是_____ 。",
       "options": [
         {
@@ -9568,11 +9998,12 @@
       ],
       "answer": "ABC",
       "type": "multi",
-      "id": 432,
-      "images": []
+      "id": 431,
+      "images": [],
+      "origNum": 432
     },
     {
-      "num": 433,
+      "num": 432,
       "stem": "一般而言,数据库是指以“表”形式管理的数据的集合,数据库被称为“相互有关联关系的数据的集合”,关于数据库关联性的体现,下列说法正确的是_____ 。 -",
       "options": [
         {
@@ -9594,11 +10025,12 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 433,
-      "images": []
+      "id": 432,
+      "images": [],
+      "origNum": 433
     },
     {
-      "num": 434,
+      "num": 433,
       "stem": "行也称元组或记录。关于“行”的叙述,正确的是_____。",
       "options": [
         {
@@ -9620,11 +10052,12 @@
       ],
       "answer": "ABCD",
       "type": "multi",
-      "id": 434,
-      "images": []
+      "id": 433,
+      "images": [],
+      "origNum": 434
     },
     {
-      "num": 435,
+      "num": 434,
       "stem": "关于数据库中“关系”的性质,下列叙述正确的是_____。",
       "options": [
         {
@@ -9646,11 +10079,12 @@
       ],
       "answer": "AB",
       "type": "multi",
-      "id": 435,
-      "images": []
+      "id": 434,
+      "images": [],
+      "origNum": 435
     },
     {
-      "num": 436,
+      "num": 435,
       "stem": "关系数据库中的“码”或“关键字”,下列说法错误是是_____。",
       "options": [
         {
@@ -9672,11 +10106,12 @@
       ],
       "answer": "ABD",
       "type": "multi",
-      "id": 436,
-      "images": []
+      "id": 435,
+      "images": [],
+      "origNum": 436
     },
     {
-      "num": 437,
+      "num": 436,
       "stem": "关系的“并”、 “差”和“交”三种操作,下列说法错误的是_____。",
       "options": [
         {
@@ -9698,11 +10133,12 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 437,
-      "images": []
+      "id": 436,
+      "images": [],
+      "origNum": 437
     },
     {
-      "num": 438,
+      "num": 437,
       "stem": "假定关系 R 和关系 S“并”运算的结果为 T,三个关系的元组个数分别是m、n 和 k,则下列有可能成立的是_____。",
       "options": [
         {
@@ -9724,188 +10160,209 @@
       ],
       "answer": "BCD",
       "type": "multi",
-      "id": 438,
-      "images": []
+      "id": 437,
+      "images": [],
+      "origNum": 438
     },
     {
-      "num": 439,
+      "num": 438,
       "stem": "数据是信息的符号化表示,可以是计算机程序的代码。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 439,
-      "images": []
+      "id": 438,
+      "images": [],
+      "origNum": 439
     },
     {
-      "num": 440,
+      "num": 439,
       "stem": "能够被计算机接收、存储、加工、传递和展示的称为计算机的数据。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 440,
-      "images": []
+      "id": 439,
+      "images": [],
+      "origNum": 440
     },
     {
-      "num": 441,
+      "num": 440,
       "stem": "无法通过主流软件工具,在合理时间内达到获取、管理、处理、并整理出真正有意义的信息的数据称为大数据。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 441,
-      "images": []
+      "id": 440,
+      "images": [],
+      "origNum": 441
     },
     {
-      "num": 442,
+      "num": 441,
       "stem": "大数据需要新的处理模式,必须采用分布式架构,如云计算的分布式处理、分布式数据库和云存储,但不需要虚拟化技术。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 442,
-      "images": []
+      "id": 441,
+      "images": [],
+      "origNum": 442
     },
     {
-      "num": 443,
+      "num": 442,
       "stem": "大数据时代最大的转变就是,放弃对因果关系的渴求,而取而代之关注相关关系。也就是说只要知道“是什么”,而不需要知道“为什么”。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 443,
-      "images": []
+      "id": 442,
+      "images": [],
+      "origNum": 443
     },
     {
-      "num": 444,
+      "num": 443,
       "stem": "数据库是相互关联的、可共享的大量数据的集合。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 444,
-      "images": []
+      "id": 443,
+      "images": [],
+      "origNum": 444
     },
     {
-      "num": 445,
+      "num": 444,
       "stem": "二维表就是数据库。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 445,
-      "images": []
+      "id": 444,
+      "images": [],
+      "origNum": 445
     },
     {
-      "num": 446,
+      "num": 445,
       "stem": "数据库管理系统(DBMS)是数据库与应用程序之间的接口,是对数据库进行控制和管理的应用软件。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 446,
-      "images": []
+      "id": 445,
+      "images": [],
+      "origNum": 446
     },
     {
-      "num": 447,
+      "num": 446,
       "stem": "数据库系统(DBS)包括计算机系统软硬件、数据库(DB)、数据库管理系统(DBMS)、数据库应用系统(DBAP)。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 447,
-      "images": []
+      "id": 446,
+      "images": [],
+      "origNum": 447
     },
     {
-      "num": 448,
+      "num": 447,
       "stem": "数据聚集成库只能用二维表的方式。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 448,
-      "images": []
+      "id": 447,
+      "images": [],
+      "origNum": 448
     },
     {
-      "num": 449,
+      "num": 448,
       "stem": "二维表组织数据的方式称为关系模式。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 449,
-      "images": []
+      "id": 448,
+      "images": [],
+      "origNum": 449
     },
     {
-      "num": 450,
+      "num": 449,
       "stem": "二维表的关键字是由一个属性组成的。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 450,
-      "images": []
+      "id": 449,
+      "images": [],
+      "origNum": 450
     },
     {
-      "num": 451,
+      "num": 450,
       "stem": "二维表中不存在完全相同的两个元组是因为关键字不同。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 451,
-      "images": []
+      "id": 450,
+      "images": [],
+      "origNum": 451
     },
     {
-      "num": 452,
+      "num": 451,
       "stem": "二维表中不同的列可以具有相同的值域。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 452,
-      "images": []
+      "id": 451,
+      "images": [],
+      "origNum": 452
     },
     {
-      "num": 453,
+      "num": 452,
       "stem": "二维表中关键字的选择是唯一的。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 453,
-      "images": []
+      "id": 452,
+      "images": [],
+      "origNum": 453
     },
     {
-      "num": 454,
+      "num": 453,
       "stem": "数据库中任意两个二维表都可以进行“并”、“交”和“差”操作。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 454,
-      "images": []
+      "id": 453,
+      "images": [],
+      "origNum": 454
     },
     {
-      "num": 455,
+      "num": 454,
       "stem": "数据库中任意一个二维表都可以进行“选择”和“投影”操作。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 455,
-      "images": []
+      "id": 454,
+      "images": [],
+      "origNum": 455
     },
     {
-      "num": 456,
+      "num": 455,
       "stem": "要使得数据库中的两个二维表进行自然连接的操作有意义(结果有元组),两个表中需要有相同的属性或属性组。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 456,
-      "images": []
+      "id": 455,
+      "images": [],
+      "origNum": 456
     },
     {
-      "num": 457,
+      "num": 456,
       "stem": "数据库中的两个二维表进行条件连接操作,两个表中必需要有相同的属性或属性组。",
       "options": [],
       "answer": "错误",
       "type": "tf",
-      "id": 457,
-      "images": []
+      "id": 456,
+      "images": [],
+      "origNum": 457
     },
     {
-      "num": 458,
+      "num": 457,
       "stem": "关系操作的结果是关系。",
       "options": [],
       "answer": "正确",
       "type": "tf",
-      "id": 458,
-      "images": []
+      "id": 457,
+      "images": [],
+      "origNum": 458
     }
   ]
 }
