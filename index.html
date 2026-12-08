@@ -3,14 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>计算思维导论 · 刷题系统</title>
-<link rel="icon" href="./favicon.ico" type="image/x-icon">
+<title>计算思维导论 · 在线答题系统</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>计算思维导论 · 刷题系统</h1>
+    <h1>计算思维导论 · 在线答题系统</h1>
     <p>共 <b id="totalCount">0</b> 道题 · 进度与错题自动保存到本机（Cookie / localStorage）</p>
   </header>
 
@@ -136,6 +135,7 @@
       <div class="result" id="result"></div>
       <div class="actions">
         <button id="btnPrev" class="ghost hidden">← 上一题</button>
+        <button id="btnSkip" class="ghost hidden">⏭ 跳过本题</button>
         <button id="btnRetry" class="ghost hidden">↻ 重做本题</button>
         <button id="btnSubmitMulti" class="primary hidden">提交答案</button>
         <button id="btnNext" class="primary hidden">下一题 →</button>
@@ -244,10 +244,10 @@
     </div>
   </section>
 
-  <div class="foot">题库共 <span id="footTotal">457</span> 道有标准答案的题目 · By wuyuLive GitHub 免费开源！</div>
+  <div class="foot">题库共 <span id="footTotal">457</span> 道有标准答案的题目 · 数据保存于本机浏览器，无需联网 · 点击图片可放大</div>
 </div>
 
 <script src="data/questions.js?v=2"></script>
-<script src="js/app.js?v=18"></script>
+<script src="js/app.js?v=19"></script>
 </body>
 </html>

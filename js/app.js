@@ -215,6 +215,8 @@ function renderQuestion(){
   $("result").className = "result"; $("result").innerHTML = "";
   $("btnNext").classList.add("hidden");
   $("btnPrev").classList.toggle("hidden", pos===0); // 练习模式上一题按钮
+  // 跳过本题：仅顺序练习模式、且本题未作答时显示
+  $("btnSkip").classList.toggle("hidden", !(state.mode==="all" && !state.answers[q.id]));
   $("btnRetry").classList.add("hidden");
   $("btnSubmitMulti").classList.toggle("hidden", q.type!=="multi");
   $("btnSubmitMulti").textContent = "提交答案";
@@ -247,6 +249,7 @@ function restoreAnswerDisplay(q, saved){
       "<br><span style='font-size:12px;color:var(--muted)'>（历史作答记录）</span>";
   }
   $("btnSubmitMulti").classList.add("hidden");
+  $("btnSkip").classList.add("hidden");
   $("btnRetry").classList.remove("hidden");
   $("btnNext").textContent = (pos===currentList.length-1) ? "完成 ✓" : "下一题 →";
   $("btnNext").classList.remove("hidden");
@@ -319,6 +322,7 @@ function checkAnswer(q){
       (q.type==="multi"?"<br><span style='font-size:13px'>（多选题，请记住所有正确选项）</span>":"");
   }
   $("btnSubmitMulti").classList.add("hidden");
+  $("btnSkip").classList.add("hidden"); // 已作答不再显示跳过
   $("btnRetry").classList.remove("hidden");
   $("btnNext").textContent = (pos===currentList.length-1) ? "完成 ✓" : "下一题 →";
   $("btnNext").classList.remove("hidden");
@@ -805,6 +809,11 @@ $("btnNext").onclick = ()=>{
 $("btnPrev").onclick = ()=>{
   if(examActive && examPos>0){ examPos--; renderExamQuestion(); }
   else if(!examActive && pos>0){ pos--; renderQuestion(); }
+};
+// 跳过本题：仅顺序练习，直接跳到下一题，不写任何作答/错题记录
+$("btnSkip").onclick = ()=>{
+  if(state.mode!=="all") return;
+  if(pos<currentList.length-1){ pos++; renderQuestion(); } else endPractice();
 };
 $("btnRetry").onclick = ()=>retryQuestion();
 $("btnSubmitMulti").onclick = ()=>{
